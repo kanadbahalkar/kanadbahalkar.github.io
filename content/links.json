@@ -1,0 +1,384 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-04",
+    "description": "Centralized link management for Kanad Bahalkar's personal brand website"
+  },
+  "site": {
+    "url": "https://kanadbahalkar.com",
+    "name": "Kanad Bahalkar"
+  },
+  "navigation": {
+    "primary": [
+      {
+        "id": "metrics",
+        "label": "Metrics",
+        "href": "/metrics",
+        "external": false,
+        "enabled": true
+      },
+      {
+        "id": "wall-of-love",
+        "label": "Wall of love",
+        "href": "/wall-of-love",
+        "external": false,
+        "enabled": true
+      },
+      {
+        "id": "media",
+        "label": "Media",
+        "href": "/media",
+        "external": false,
+        "enabled": true
+      },
+      {
+        "id": "awards",
+        "label": "Awards",
+        "href": "/awards",
+        "external": false,
+        "enabled": true
+      },
+      {
+        "id": "blog",
+        "label": "Blog",
+        "href": "/blog",
+        "external": false,
+        "enabled": true
+      }
+    ],
+    "cta": {
+      "label": "Get in Touch",
+      "href": "/contact",
+      "external": false
+    },
+    "logo": {
+      "text": "Kanad Bahalkar",
+      "href": "/",
+      "external": false
+    }
+  },
+  "social": {
+    "linkedin": {
+      "label": "LinkedIn",
+      "username": "[your-linkedin]",
+      "url": "https://linkedin.com/in/[your-linkedin]",
+      "enabled": true
+    },
+    "github": {
+      "label": "GitHub",
+      "username": "[your-github]",
+      "url": "https://github.com/[your-github]",
+      "enabled": true
+    },
+    "twitter": {
+      "label": "Twitter/X",
+      "username": "@[your-twitter]",
+      "url": "https://twitter.com/[your-twitter]",
+      "enabled": true
+    },
+    "email": {
+      "label": "Email",
+      "address": "kanad@example.com",
+      "url": "mailto:kanad@example.com",
+      "enabled": true
+    }
+  },
+  "contact": {
+    "email": "kanad@example.com",
+    "linkedin": "https://linkedin.com/in/[your-linkedin]",
+    "twitter": "https://twitter.com/[your-twitter]",
+    "calendly": "https://calendly.com/[your-calendly]",
+    "phone": "+1 (XXX) XXX-XXXX"
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Services",
+        "links": [
+          {
+            "label": "Advisory",
+            "href": "/#services",
+            "external": false
+          },
+          {
+            "label": "Fractional CPO",
+            "href": "/#services",
+            "external": false
+          },
+          {
+            "label": "Workshops",
+            "href": "/#services",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Expertise",
+        "links": [
+          {
+            "label": "AI Strategy",
+            "href": "/#expertise",
+            "external": false
+          },
+          {
+            "label": "Product Leadership",
+            "href": "/#expertise",
+            "external": false
+          },
+          {
+            "label": "Team Building",
+            "href": "/#expertise",
+            "external": false
+          }
+        ]
+      },
+      {
+        "title": "Connect",
+        "links": [
+          {
+            "label": "Contact",
+            "href": "/contact",
+            "external": false
+          },
+          {
+            "label": "LinkedIn",
+            "href": "https://linkedin.com/in/[your-linkedin]",
+            "external": true
+          },
+          {
+            "label": "Twitter",
+            "href": "https://twitter.com/[your-twitter]",
+            "external": true
+          }
+        ]
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/in/[your-linkedin]",
+      "github": "https://github.com/[your-github]",
+      "twitter": "https://twitter.com/[your-twitter]",
+      "email": "mailto:kanad@example.com"
+    },
+    "copyright": "© 2025 Kanad Bahalkar. All rights reserved.",
+    "legal": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy",
+        "external": false,
+        "enabled": false
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms",
+        "external": false,
+        "enabled": false
+      }
+    ]
+  },
+  "pages": {
+    "home": {
+      "path": "/",
+      "cta": {
+        "primary": {
+          "label": "Get in Touch",
+          "href": "/contact",
+          "external": false
+        },
+        "secondary": {
+          "label": "View Projects",
+          "href": "/#case-studies",
+          "external": false
+        }
+      },
+      "sections": {
+        "media": {
+          "viewAll": {
+            "label": "See All Media",
+            "href": "/media",
+            "external": false
+          }
+        },
+        "awards": {
+          "viewAll": {
+            "label": "See All Awards",
+            "href": "/awards",
+            "external": false
+          }
+        },
+        "blog": {
+          "viewAll": {
+            "label": "See All Posts",
+            "href": "/blog",
+            "external": false
+          }
+        }
+      }
+    },
+    "wallOfLove": {
+      "path": "/wall-of-love",
+      "backLink": {
+        "label": "← Back to Home",
+        "href": "/",
+        "external": false
+      },
+      "cta": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      }
+    },
+    "media": {
+      "path": "/media",
+      "backLink": {
+        "label": "← Back to Home",
+        "href": "/",
+        "external": false
+      },
+      "cta": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      }
+    },
+    "awards": {
+      "path": "/awards",
+      "backLink": {
+        "label": "← Back to Home",
+        "href": "/",
+        "external": false
+      },
+      "cta": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      }
+    },
+    "metrics": {
+      "path": "/metrics",
+      "backLink": {
+        "label": "← Back to Home",
+        "href": "/",
+        "external": false
+      },
+      "cta": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      }
+    },
+    "contact": {
+      "path": "/contact",
+      "backLink": {
+        "label": "← Back to Home",
+        "href": "/",
+        "external": false
+      },
+      "social": {
+        "email": "mailto:kanad@example.com",
+        "linkedin": "https://linkedin.com/in/[your-linkedin]",
+        "twitter": "https://twitter.com/[your-twitter]"
+      }
+    },
+    "analytics": {
+      "path": "/analytics",
+      "loginPath": "/analytics/login",
+      "backLink": {
+        "label": "← Home",
+        "href": "/",
+        "external": false
+      }
+    }
+  },
+  "externalResources": {
+    "portfolio": {
+      "potion": {
+        "name": "Potion",
+        "description": "AI Video Prospecting Platform",
+        "url": "https://potion.com",
+        "enabled": false
+      },
+      "google": {
+        "name": "Google Health",
+        "description": "Healthcare Product Initiatives",
+        "url": "https://health.google.com",
+        "enabled": false
+      },
+      "pirashield": {
+        "name": "PiraShield",
+        "description": "Anti-Piracy Search Engine",
+        "url": "https://pirashield.com",
+        "enabled": false
+      }
+    },
+    "trustedBy": {
+      "companies": [
+        {
+          "name": "Google",
+          "url": "https://google.com",
+          "enabled": false
+        },
+        {
+          "name": "Potion",
+          "url": "https://potion.com",
+          "enabled": false
+        },
+        {
+          "name": "Northeastern University",
+          "url": "https://northeastern.edu",
+          "enabled": false
+        },
+        {
+          "name": "PiraShield",
+          "url": "https://pirashield.com",
+          "enabled": false
+        }
+      ]
+    },
+    "media": {
+      "speaking": [],
+      "podcasts": [],
+      "coverage": []
+    }
+  },
+  "callToActions": {
+    "default": {
+      "label": "Get in Touch",
+      "href": "/contact",
+      "external": false
+    },
+    "consultation": {
+      "label": "Book a Consultation",
+      "href": "/contact",
+      "external": false
+    },
+    "services": {
+      "advisory": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      },
+      "fractionalCPO": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      },
+      "workshops": {
+        "label": "Get in Touch",
+        "href": "/contact",
+        "external": false
+      }
+    },
+    "newsletter": {
+      "label": "Subscribe to Newsletter",
+      "href": "#newsletter",
+      "external": false,
+      "enabled": false
+    }
+  },
+  "utilities": {
+    "sitemap": "/sitemap.xml",
+    "rss": "/rss.xml",
+    "robots": "/robots.txt"
+  }
+}
+

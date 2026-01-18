@@ -1,0 +1,767 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-04",
+    "description": "Centralized text content management for Kanad Bahalkar's personal brand website"
+  },
+  "site": {
+    "name": "Kanad Bahalkar",
+    "tagline": "Fractional CPO | AI & Product Leader",
+    "description": "Fractional CPO for seed-stage SaaS startups",
+    "fullBio": "Former Google Engineer turned startup founder. Specializing in product-market fit for SaaS & AI startups."
+  },
+  "home": {
+    "hero": {
+      "badge": {
+        "text": "Available for consulting",
+        "enabled": true
+      },
+      "headline": "I'll get your startup to Product-Market Fit in 90-days",
+      "description": "I'm a former Google Engineer turned startup founder. I will measurably give your startup strong PMF within a quarter.",
+      "cta": {
+        "primary": "Get in Touch",
+        "secondary": "View Work"
+      },
+      "techStack": {
+        "label": "Tech Stack",
+        "items": ["React", "Next.js", "TypeScript", "Python", "TensorFlow", "OpenAI"]
+      }
+    },
+    "trustedBy": {
+      "badge": "Trusted By",
+      "headline": "Proven track record",
+      "description": "Building impactful products at world-class companies and helping startups achieve product-market fit.",
+      "companies": [
+        "Google",
+        "Potion",
+        "Knit Health"
+      ]
+    },
+    "caseStudies": {
+      "badge": "Case Studies",
+      "headline": "Building impactful products from 0 to 1",
+      "description": "Real projects, real impact. See how strategic product leadership drives growth for startups and established companies alike.",
+      "projects": [
+        {
+          "title": "AI Video Prospecting Platform",
+          "description": "Built and scaled Potion from concept to launch, helping sales teams personalize outreach at scale.",
+          "company": "Potion",
+          "metrics": ["16,000+ users", "Enterprise clients: SAP, PandaDoc"]
+        },
+        {
+          "title": "Healthcare Product Initiatives",
+          "description": "Led UX engineering for Google Health products, improving healthcare accessibility through AI-driven solutions.",
+          "company": "Google Health",
+          "metrics": ["Global impact", "HIPAA compliant"]
+        },
+        {
+          "title": "Anti-Piracy Search Engine",
+          "description": "Architected and launched PiraShield, a specialized search engine for content protection and anti-piracy enforcement.",
+          "company": "PiraShield",
+          "metrics": ["1M+ scans", "98% accuracy"]
+        }
+      ]
+    },
+    "expertise": {
+      "badge": "Expertise Areas",
+      "headline": "Strategic leadership at the intersection of AI and Product",
+      "description": "Building AI products from 0 to 1 with the right strategy, team structure, and technical vision for sustainable growth.",
+      "areas": [
+        {
+          "title": "AI Strategy & Product-Market Fit",
+          "description": "Navigate the complex landscape of AI implementation with proven frameworks for finding product-market fit. From ideation to launch, I help startups identify the right AI use cases and validate them with real users."
+        },
+        {
+          "title": "Building High-Performing Teams",
+          "description": "Assemble and lead cross-functional teams that ship fast and iterate faster. Expert in hiring, team structure, process design, and creating a culture of ownership and excellence."
+        },
+        {
+          "title": "Technical Vision & Architecture",
+          "description": "Bridge the gap between business goals and technical execution. I translate strategy into scalable technical architecture, balancing speed with long-term sustainability."
+        },
+        {
+          "title": "0-to-1 Product Execution",
+          "description": "Master at taking products from concept to launch. Experienced in rapid prototyping, user research, iterative development, and achieving early traction in competitive markets."
+        }
+      ]
+    },
+    "testimonials": {
+      "badge": "What People Say",
+      "headline": "Real Testimonials",
+      "description": "Here's what customers, clients and colleagues have said about working together.",
+      "items": [
+        {
+          "quote": "Kanad is a breeze to work with. He has a great sense of humor, is a talented and competent engineer, and is cool under pressure. His proactive nature, coupled with his unique insight made and ability to break things down to simple steps made him valuable teammate that we looked to for a myriad of complex challenges.",
+          "name": "Beno Chapman",
+          "title": "Principal Architect",
+          "company": "Google",
+          "image": "testimonial-beno-chapman"
+        },
+        {
+          "quote": "Working with Kanad as a Fractional CPO transformed our product organization. He brought structure, clarity, and a data-driven approach that helped us scale from 5 to 50 users in 3 months.",
+          "name": "[Product Leader Name]",
+          "title": "VP of Product",
+          "company": "[SaaS Company]",
+          "image": "placeholder"
+        },
+        {
+          "quote": "Kanad's workshop on AI strategy for product teams was phenomenal. His real-world examples and frameworks gave our team immediate value and actionable insights.",
+          "name": "[Tech Leader Name]",
+          "title": "CTO",
+          "company": "[Tech Company]",
+          "image": "placeholder"
+        }
+      ]
+    },
+    "services": {
+      "badge": "Consulting Services",
+      "headline": "Flexible engagement models for every stage",
+      "description": "From strategic advisory to hands-on fractional leadership, find the right level of support for your product journey.",
+      "offerings": [
+        {
+          "name": "Advisory",
+          "tagline": "Strategic guidance for critical product decisions",
+          "description": "Strategic guidance for critical product decisions and AI implementation.",
+          "pricing": "Monthly retainer",
+          "features": [
+            "4-6 hours per month",
+            "Strategic product roadmap",
+            "AI implementation guidance",
+            "Product-market fit validation",
+            "Quarterly planning sessions",
+            "On-demand Slack/email support"
+          ],
+          "ideal": "Early-stage founders needing expert guidance"
+        },
+        {
+          "name": "Fractional CPO",
+          "tagline": "Part-time Chief Product Officer for hands-on leadership",
+          "description": "Part-time Chief Product Officer embedded in your team for hands-on leadership.",
+          "pricing": "Part-time engagement",
+          "features": [
+            "2-3 days per week embedded",
+            "Team hiring and management",
+            "Product strategy and execution",
+            "Stakeholder management",
+            "Weekly 1:1s with team",
+            "OKRs and metrics tracking",
+            "Board-level reporting"
+          ],
+          "ideal": "Seed to Series A startups scaling product"
+        },
+        {
+          "name": "Workshops & Training",
+          "tagline": "Team enablement and skill development",
+          "description": "Team enablement and skill development for AI product leadership.",
+          "pricing": "Custom engagements",
+          "features": [
+            "Half-day or full-day sessions",
+            "AI product strategy frameworks",
+            "Product discovery techniques",
+            "User research best practices",
+            "Team workshops and training",
+            "Custom curriculum available"
+          ],
+          "ideal": "Teams wanting to level up their product skills"
+        }
+      ]
+    },
+    "faq": {
+      "badge": "FAQ",
+      "headline": "Frequently Asked Questions",
+      "description": "Common questions about working together, engagement models, and expected outcomes.",
+      "questions": [
+        {
+          "question": "What is a Fractional Chief Product Officer?",
+          "answer": "A Fractional CPO provides part-time, executive-level product leadership to your company. You get the strategic expertise and hands-on guidance of a seasoned CPO without the full-time commitment. I work embedded in your team, typically 2-3 days per week, leading product strategy, team management, and roadmap execution."
+        },
+        {
+          "question": "How do you approach AI product strategy?",
+          "answer": "I start by understanding your business goals and user needs, then identify where AI can create genuine value. My approach focuses on finding product-market fit first, then scaling. I help you avoid common AI pitfalls like over-engineering or chasing the latest models without clear use cases. The goal is sustainable AI products that users love."
+        },
+        {
+          "question": "What's the typical engagement length?",
+          "answer": "It varies based on your needs. Advisory engagements are typically 3-6 months with monthly retainers. Fractional CPO roles usually start with a 6-month commitment, often extending as we see results. Workshop engagements can be one-time or recurring. I'm flexible and prioritize finding what works best for your company stage and goals."
+        },
+        {
+          "question": "Do you work with international companies?",
+          "answer": "Yes! I work with companies globally. Most of my engagements are remote-first, with occasional in-person visits for key milestones or workshops. I'm based in the US (EST timezone) but regularly work across US, Europe, and Asia time zones."
+        },
+        {
+          "question": "What results can I expect?",
+          "answer": "Results vary by engagement type, but clients typically see: clearer product strategy and roadmap, improved team velocity and execution, validated product-market fit hypotheses, better alignment between tech and business, and measurable growth in key metrics. I focus on both quick wins and long-term sustainable growth."
+        },
+        {
+          "question": "How do you measure success?",
+          "answer": "Success metrics are defined together at the start of our engagement. Common metrics include: time to product-market fit, user growth and retention, team velocity and shipping cadence, quality of product decisions, and stakeholder satisfaction. I believe in data-driven approaches and regular check-ins to ensure we're moving the needle on what matters most to your business."
+        }
+      ]
+    },
+    "cta": {
+      "headline": "Let's discuss your product vision",
+      "description": "Whether you need strategic guidance or hands-on leadership, let's explore how we can work together to build your AI product.",
+      "buttonText": "Get in Touch"
+    }
+  },
+  "wallOfLove": {
+    "hero": {
+      "badge": "Wall of Love",
+      "headline": "Real impact, real testimonials",
+      "description": "See what customers, users, and colleagues have to say about working together."
+    },
+    "userImpact": {
+      "badge": "Impact",
+      "headline": "Real impact across organizations",
+      "description": "Trusted by thousands of users and leading companies to build better products and drive meaningful results.",
+      "metrics": [
+        {
+          "value": "10,000,000",
+          "title": "Users Impacted",
+          "description": "Active users across products I've built and launched, from startups to enterprise solutions."
+        },
+        {
+          "value": "20+",
+          "title": "Product Launches",
+          "description": "Successful 0-to-1 product launches and major feature releases across web, mobile, and AI platforms."
+        },
+        {
+          "value": "15+",
+          "title": "Companies Advised",
+          "description": "Pre-seed to Series A startups guided through product strategy, AI implementation, and scaling."
+        }        
+      ]
+    },
+    "customerTestimonials": {
+      "badge": "Customer Love",
+      "headline": "What customers say about the products we've built",
+      "description": "Real feedback from users of Potion, Google Health, PiraShield, and other products I've led.",
+      "placeholder": {
+        "quote": "This product has completely transformed how we work. The AI features are incredibly intuitive and save us hours every week.",
+        "name": "[Customer Name]",
+        "title": "[Job Title]",
+        "company": "[Company Name]"
+      }
+    },
+    "coworkerEndorsements": {
+      "badge": "Team Endorsements",
+      "headline": "What colleagues and team members say",
+      "description": "Endorsements from engineers, designers, and product managers I've worked with at Google, Potion, and other companies.",
+      "placeholder": {
+        "quote": "Working with Kanad has elevated my skills as a product manager. His mentorship and frameworks are invaluable.",
+        "name": "[Colleague Name]",
+        "title": "[Job Title]",
+        "company": "[Company Name]",
+        "image": "/placeholder-user.jpeg"
+      },
+      "items": [
+        {
+          "quote": "Kanad's role at Knit Health was both essential and critical as he was leading our technology efforts to execute the product. The innovation proposed and executed by him led to Knit Health's acquisition by Google.",
+          "name": "David Janssens",
+          "title": "Chief Executive Officer",
+          "company": "Knit Health (Acquired by Google)",
+          "image": "/testimonial-david-janssens.jpeg"
+        },
+        {
+          "quote": "I've had the privilege of working with Kanad on several different projects (Tapp, TextaGrams, Imperssly, InstantSurvey, SiteBuilder), and for more than 3 years at Endurance International. Originally hired as a developer, he stepped in and learned UX design and related tools. He took every task given him with a \"challenge accepted\" attitude. He is a talented developer, UX designer, project manager and is not afraid to get his hands dirty. He is a technically sound, proactive, and results oriented employee ready to put his energy and time toward whatever is necessary to help the project succeed. Thanks for all your help and the opportunity to work on so many fun projects together.",
+          "name": "Curt Raffi",
+          "title": "Chief Product Officer | GM | Board Chair",
+          "company": "Digital Federal Credit Union",
+          "image": "/testimonial-curt-raffi.jpeg"
+        },
+        {
+          "quote": "He is a truly exceptional individual whom the tech entrepreneurship community is lucky to have – and I am excited about the impact he will have on our industry.",
+          "name": "David Booth",
+          "title": "Chief Executive Officer",
+          "company": "OnDeck",
+          "image": "/testimonial-david-booth.jpeg"
+        },
+        {
+          "quote": "Kanad is a knowledgeable developer and a helpful team member. Being the only data visualization engineer on the team, his skills were invaluable. He was always approachable and had a pleasant demeanor.",
+          "name": "Margaret Potnick",
+          "title": "Product Marketing Leader",
+          "company": "GTM & Pricing Strategy for PE-Backed SaaS",
+          "image": "/testimonial-margaret-potnick.jpeg"
+        },
+        {
+          "quote": "Kanad is a fantastic developer and a hustler. From the beginning, Kanad struck me as a creative problem solver! He is extremely passionate about coding and building amazing products. I saw a promising engineer when he had designed a progressive profiling survey system for me within a day. Even though he wasn't on my team, he went out of his way to help us finish the project. Kanad has an eye for good design. He gets a kick out of building quality products from scratch. I have seen the fun side-projects he has built and I know if he is left alone in a room he can come up with amazing ideas and bring them to life in record time. I highly recommend Kanad for the developer and designer role.",
+          "name": "Tarun Bhatti",
+          "title": "VP, Product Marketing",
+          "company": "Scaling SaaS, AI & Cloud Platforms",
+          "image": "/testimonial-tarun-bhatti.jpeg"
+        },
+        {
+          "quote": "Kanad is a breeze to work with. He has a great sense of humor, is a talented and competent engineer, and is cool under pressure. His proactive nature, coupled with his unique insight made and ability to break things down to simple steps made him valuable teammate that we looked to for a myriad of complex challenges.",
+          "name": "Beno Chapman",
+          "title": "Technology & Business Leader | Advisor",
+          "company": "Google",
+          "image": "/testimonial-beno-chapman.jpeg"
+        },
+        {
+          "quote": "He is a passionate engineer, and very strong technologically. He was always prompt, and always took initiative with implementing new technologies in the business.",
+          "name": "Luca Sechi",
+          "title": "Chief Strategy Officer",
+          "company": "Circumference Group",
+          "image": "/testimonial-luca-sechi.jpeg"
+        },
+        {
+          "quote": "Kanad is one of the most helpful and innovative people I have worked with during my career. He is enthusiastic, positive and passionate about his work. Kanad is always willing to help me problem solve or ideate. He on so many occasions was extremely flexible to help me fix code on creative deliverables and also created highly valuable user reports that informed successful marketing campaigns.",
+          "name": "Amanda Markell",
+          "title": "Customer Marketing Director",
+          "company": "Toast, Inc.",
+          "image": "/testimonial-amanda-markell.jpeg"
+        },
+        {
+          "quote": "I had the pleasure of working with Kanad on a project that involved his startup. Kanad is an empathetic and effective leader who knows how to motivate his team and deliver results. He has excellent skills in managing a team, setting clear expectations, and communicating feedback. Kanad is also very knowledgeable about the product development process and has a keen eye for design and usability. I highly recommend Kanad for anything related to product ideation, GTM & scaling a startup.",
+          "name": "Balaji Thiyagarajan",
+          "title": "Demand Gen",
+          "company": "Mavlers",
+          "image": "/testimonial-balaji-thiyagarajan.jpeg"
+        }
+      ]
+    }
+  },
+  "media": {
+    "hero": {
+      "badge": "Media & Speaking",
+      "headline": "Thought Leadership and Recognition",
+      "description": "Speaking engagements, podcasts, and interviews where I share my expertise on building AI products and leading teams."
+    },
+    "publicSpeaking": {
+      "badge": "Public Speaking",
+      "headline": "Keynotes, Conferences & Workshops",
+      "description": "Sharing insights and expertise on AI and Product Leadership at industry-leading events.",
+      "placeholder": {
+        "event": "[Conference Name 2024]",
+        "title": "Building AI Products That Users Actually Want",
+        "date": "October 2024",
+        "location": "San Francisco, CA",
+        "description": "Keynote on finding product-market fit for AI products, covering real case studies and frameworks for validation."
+      }
+    },
+    "podcasts": {
+      "badge": "Podcasts",
+      "headline": "Podcast Appearances & Interviews",
+      "description": "In-depth conversations about AI product strategy, startup challenges, and product leadership.",
+      "placeholder": {
+        "show": "[Podcast Name]",
+        "title": "From Google to Startup: Building AI Products",
+        "date": "September 2024",
+        "duration": "45 minutes",
+        "description": "Discussing the transition from big tech to startup life, AI product strategy, and lessons learned building Potion."
+      }
+    },
+    "mediaCoverage": {
+      "badge": "Media Coverage",
+      "headline": "Thought Leadership and Recognition",
+      "description": "Featured articles, interviews, and mentions in tech publications.",
+      "placeholder": {
+        "publication": "[Publication Name]",
+        "type": "Article",
+        "title": "How This Former Google Engineer is Revolutionizing Sales with AI",
+        "date": "August 2024",
+        "description": "Profile piece on building Potion and the future of AI-powered sales tools."
+      }
+    },
+    "items": [
+      {
+        "event": "Podcast",
+        "title": "From 0 to $100 Million Revenue: How Jim Yu Built an Enterprise SEO Empire with BrightEdge",
+        "date": "Apr 2024",
+        "description": "In this exclusive interview, we sit down with Jim Yu, a visionary entrepreneur who scaled his business from zero to a staggering $100 million+ empire, all fueled by the power of Enterprise SEO.",
+        "image": "/media-video-jim-yu.jpg",
+        "link": "https://www.youtube.com/watch?v=a5Nw77looSo"
+      },
+      {
+        "event": "Podcast",
+        "title": "Ignite Startups: Kanad Bahalkar's Revolutionary Approach to Video Marketing with Potion",
+        "date": "Apr 2024",
+        "description": "In this episode of the Ignite podcast, host Brian Bell welcomes Kanad Bahalkar, founder of Potion and former engineer at Google and Endurance. The episode kicks off with Brian expressing his appreciation for the intimate and focused conversations enabled by the podcast format, which he compares to a form of meditation. Kanad echoes the sentiment, noting how such deep engagement contrasts with the often superficial interactions at social events.",
+        "image": "/media-video-ignite-startups.jpg",
+        "link": "https://www.youtube.com/watch?v=uva26rRAdj8"
+      },
+      {
+        "event": "Panel Discussion",
+        "title": "Internet 2.0 Conference | Las Vegas, USA",
+        "date": "May 2023",
+        "description": "Dr. Raffaele Luca Amalfi, CEO & Co-founder at Seguente; Madhumita Bhattacharyya, Founder & CEO at Wisdom AI; Eva Agapaki, AI Assistant Professor at University of Florida and Co-founder at TENET TWIN; Kanad Bahalkar, Chief Product Officer at Potion; Milan Dordevic, MBA, PMP, Director, Product Development at Proctorio; Dr. John Kim, CIO at Seguente. share their opinions and ideas on the topic, 'Artificial Intelligence: Investment Trends And Industry Uses' in this panel discussion at the Internet 2.0 Conference's Winter 2022 Edition held at  Mandalay Bay, Las Vegas, USA",
+        "image": "/media-video-internet-2.0-conference.jpg",
+        "link": "https://www.youtube.com/watch?v=Q4GwG61ukKk"
+      },
+      {
+        "event": "Podcast",
+        "title": "NachoTuesday: Designing Great Software User Experiences",
+        "date": "Dec 2023",
+        "description": "Nacho Tuesday webinars are designed for you to learn about incredible new SaaS tools to grow or manage your business and exclusive \"behind the scenes\" stories about how these companies were started, lessons from key executives, and professional insight into key industry themes.",
+        "image": "/media-video-nacho-tuesday.jpg",
+        "link": "https://www.youtube.com/watch?v=noZoVWgJKgM"
+      },
+      {
+        "event": "YouTube",
+        "title": "Bidniss Meme Review Ep#1 | We Funded This Meme-ing: B2B Pros Throw Down",
+        "date": "Apr 2024",
+        "description": "Get ready to witness the glorious collision of business suits and business memes! We, your friendly neighborhood B2B pros, just funded our way into the meme world and there's no turning back.",
+        "image": "/media-video-bidniss-meme-review.jpg",
+        "link": "https://www.youtube.com/watch?v=j3ZterqTdh0"
+      },
+      {
+        "event": "Podcast",
+        "title": "RevOps Insights With Potion",
+        "date": "Jan 2024",
+        "description": "Exclusive interview where Kanad shares his Revenue Ops journey, strategies for success, and insights on AI trends.",
+        "image": "/media-video-revops-insights-with-potion.jpg",
+        "link": "https://www.youtube.com/watch?v=72i51Y53Zmo"
+      },
+      {
+        "event": "Podcast",
+        "title": "20-Minute Leaders with Kanad Bahalkar",
+        "date": "Jul 2022",
+        "description": "Kanad is the CPO and Co-founder of Potion. Kanad is an ex-Googler and was an early employee at Knit Health, a camera that could detect sleeping and breathing disorders using AI.",
+        "image": "/media-video-20-minute-leaders.jpg",
+        "link": "https://youtube.com/watch?v=_gyzeM1hrdU"
+      },
+      {
+        "event": "News",
+        "title": "Kanad Bahalkar built the new weapon for sales teams: Potion's AI Video Outreach Solution",
+        "date": "Nov 2022",
+        "description": "News coverage about Potion's AI video outreach solution and its impact on sales teams.",
+        "image": "/media-news-biz-community.jpg",
+        "link": "https://www.bizcommunity.com/Article/196/20/233781.html"
+      },
+      {
+        "event": "News",
+        "title": "Potion Launches, Aims to Use Generative AI to Mass-Create Personalized Videos",
+        "date": "Mar 2023",
+        "description": "Coverage of Potion's launch and its innovative use of generative AI for personalized video creation.",
+        "image": "/media-news-access-newswire.png",
+        "link": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/potion-launches-aims-to-use-generative-ai-to-mass-create-personal-746335"
+      },
+      {
+        "event": "News",
+        "title": "Potion Launches, Aims to Use Generative AI to Mass-Create Personalized Videos",
+        "date": "Sep 2022",
+        "description": "Finance news coverage of Potion's launch and generative AI capabilities for personalized video creation.",
+        "image": "/media-news-yahoo-finance.png",
+        "link": "https://finance.yahoo.com/news/potion-launches-aims-generative-ai-213000792.html"
+      },
+      {
+        "event": "News",
+        "title": "For Co-founder of Potion, Kanad Bahalkar, AI is the Solution for Scalability Problems in the Sales Tech Industry",
+        "date": "Oct 2022",
+        "description": "Interview with Kanad Bahalkar about how AI solves scalability challenges in the sales technology industry.",
+        "image": "/media-news-daily-caller.webp",
+        "link": "https://dailycaller.com/2022/10/11/for-co-founder-of-potion-kanad-bahalkar-ai-is-the-solution-for-scalability-problems-in-the-sales-tech-industry/"
+      },
+      {
+        "event": "News",
+        "title": "Potion's Founder Kanad Bahalkar: Using Artificial Intelligence to Change the Way Sales are Made",
+        "date": "Oct 2022",
+        "description": "Profile piece on Kanad Bahalkar and how Potion is revolutionizing sales through artificial intelligence.",
+        "image": "/media-news-international-business-times.webp",
+        "link": "https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026"
+      },
+      {
+        "event": "News",
+        "title": "Globee Awards Recognition",
+        "date": "May 2023",
+        "description": "Recognition and awards received by Kanad Bahalkar at the Globe Awards.",
+        "image": "/media-news-globeeawards.png",
+        "link": "https://globeeawards.com/kanad-bahalkar/"
+      },
+      {
+        "event": "Blog Feature",
+        "title": "Journey from a UX Engineer to Startup Founder",
+        "date": "July 2022",
+        "description": "Feature story on Kanad Bahalkar's journey from UX engineer to startup founder, sharing insights and lessons learned.",
+        "image": "/media-blog-exaltitude.png",
+        "link": "https://www.exaltitude.io/blogs/journey-from-a-ux-engineer-to-startup-founder"
+      },
+      {
+        "event": "Blog Feature",
+        "title": "Revolutionizing Email Outreach with a Cutting-Edge Video Solution",
+        "date": "Dec 2023",
+        "description": "Case study on how Potion revolutionized email outreach with innovative video solutions for sales teams.",
+        "image": "/media-blog-coditude.png",
+        "link": "https://www.coditude.com/case-studies/revolutionizing-email-outreach-with-a-cutting-edge-video-solution/"
+      },
+      {
+        "event": "Writeups",
+        "title": "16 Essential Video Analytics Metrics To Track",
+        "date": "Feb 2024",
+        "description": "Understanding the analytics metrics behind your videos is like having a secret weapon in your digital arsenal. This comprehensive guide explores the essential video analytics metrics to track for your next campaign.",
+        "image": "/media-blog-linkedin.png",
+        "link": "https://www.linkedin.com/pulse/16-essential-video-analytics-metrics-you-simply-cant-ignore-bahalkar-gwcgc/"
+      },
+      {
+        "event": "Writeups",
+        "title": "Generative Media: Why Audio & Video Generation is Tech's Next Big Leap",
+        "date": "Nov 2022",
+        "description": "Exploring why audio and video generation represents technology's next major advancement, diving into the potential of generative media and its impact on the future of content creation.",
+        "image": "/media-blog-hackernoon.png",
+        "link": "https://hackernoon.com/generative-media-why-audio-and-video-generation-is-techs-next-big-leap"
+      },
+      {
+        "event": "Writeups",
+        "title": "Kanad Bahalkar Of Potion On Mastering the Art of Remote Selling in a Post-Pandemic World",
+        "date": "May 2024",
+        "description": "An in-depth interview with Kanad Bahalkar sharing insights on mastering remote selling strategies and adapting sales approaches in the post-pandemic business landscape.",
+        "image": "/media-blog-authority-magazine.png",
+        "link": "https://medium.com/authority-magazine/kanad-bahalkar-of-potion-on-mastering-the-art-of-remote-selling-in-a-post-pandemic-world-f642334ad24f"
+      }
+    ]
+  },
+  "awards": {
+    "hero": {
+      "badge": "Recognition",
+      "headline": "News coverage",
+      "description": "Recognition for contributions to AI, product leadership, and innovation in the tech industry."
+    },
+    "items": {
+      "badge": "Awards & Recognition",
+      "headline": "Celebrating Achievements",
+      "description": "Highlighting key awards, honors, and recognition received for contributions to the tech industry.",
+      "placeholder": {
+        "name": "[Award Name]",
+        "organization": "[Awarding Organization]",
+        "year": "2024",
+        "description": "Recognized for outstanding contributions to AI product development and innovation in the startup ecosystem."
+      },
+      "items": [
+        {
+          "name": "Kanad Bahalkar built the new weapon for sales teams: Potion's AI Video Outreach Solution",
+          "organization": "News",
+          "year": "Nov 2022",
+          "description": "Covered by Biz Community",
+          "icon": "/news-biz-community-favicon.png",
+          "link": "https://www.bizcommunity.com/Article/196/20/233781.html"
+        },
+        {
+          "name": "Potion Launches, Aims to Use Generative AI to Mass-Create Personalized Videos",
+          "organization": "News",
+          "year": "Mar 2023",
+          "description": "Covered by Yahoo Finance",
+          "icon": "/news-yahoo-finance-favicon.jpg",
+          "link": "https://finance.yahoo.com/news/potion-launches-aims-generative-ai-213000792.html"
+        },
+        {
+          "name": "Potion's Founder, Kanad Bahalkar, Is Using Artificial Intelligence To Change The Way Sales Are Made",
+          "organization": "News",
+          "year": "Sep 2022",
+          "description": "Covered by International Business Times",
+          "icon": "/news-international-business-times-favicon.png",
+          "link": "https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026"
+        },
+        {
+          "name": "For Co-founder of Potion, Kanad Bahalkar, AI Is The Solution For Scalability Problems In The Sales Tech Industry",
+          "organization": "News",
+          "year": "Oct 2022",
+          "description": "Covered by Daily Caller",
+          "icon": "/news-daily-caller-favicon.jpg",
+          "link": "https://dailycaller.com/2022/10/11/for-co-founder-of-potion-kanad-bahalkar-ai-is-the-solution-for-scalability-problems-in-the-sales-tech-industry/"
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "hero": {
+      "badge": "Impact Metrics",
+      "headline": "Measurable impact across organizations",
+      "description": "Key performance indicators and results from my work at Potion, Google, Knit Health, and Endurance."
+    },
+    "potion": {
+      "badge": "Potion Impact",
+      "headline": "Driving Growth at Potion",
+      "description": "Key metrics and achievements from building and scaling Potion.",
+      "metrics": [
+        {
+          "value": "16,000+",
+          "title": "Active Users",
+          "description": "Sales professionals using Potion for personalized video prospecting across 50+ countries."
+        },
+        {
+          "value": "300%",
+          "title": "YoY Growth",
+          "description": "Year-over-year user growth driven by product-led growth strategy and viral sharing."
+        },
+        {
+          "value": "45%",
+          "title": "Conversion Rate",
+          "description": "Free to paid conversion rate, significantly above industry average for SaaS products."
+        },
+        {
+          "value": "98%",
+          "title": "User Satisfaction",
+          "description": "Net Promoter Score (NPS) demonstrating exceptional product-market fit and user love."
+        }
+      ]
+    },
+    "google": {
+      "badge": "Google Impact",
+      "headline": "Scaling Healthcare Solutions at Google",
+      "description": "Contributions to Google Health products and AI-driven healthcare initiatives.",
+      "metrics": [
+        {
+          "value": "10M+",
+          "title": "Lives Impacted",
+          "description": "Users benefiting from healthcare products and AI diagnostic tools I contributed to."
+        },
+        {
+          "value": "5",
+          "title": "Product Launches",
+          "description": "Major product releases and features shipped during tenure on Google Health team."
+        },
+        {
+          "value": "40%",
+          "title": "Performance Gain",
+          "description": "Improvement in diagnostic accuracy through UX optimizations and AI model refinements."
+        },
+        {
+          "value": "15+",
+          "title": "Team Members",
+          "description": "Engineers and designers mentored and collaborated with on healthcare initiatives."
+        }
+      ]
+    },
+    "knitHealth": {
+      "badge": "Knit Health Impact",
+      "headline": "Building Healthcare Tech at Knit",
+      "description": "Product leadership and engineering contributions to Knit Health's platform.",
+      "metrics": [
+        {
+          "value": "5,000+",
+          "title": "Patients Served",
+          "description": "Patients receiving improved care through Knit Health's care coordination platform."
+        },
+        {
+          "value": "30%",
+          "title": "Efficiency Gain",
+          "description": "Reduction in care coordination time through streamlined workflows and automation."
+        },
+        {
+          "value": "12",
+          "title": "Integrations",
+          "description": "Healthcare system integrations built to enable seamless data exchange and interoperability."
+        },
+        {
+          "value": "99.9%",
+          "title": "Uptime",
+          "description": "System reliability ensuring healthcare providers can access critical patient data 24/7."
+        }
+      ]
+    },
+    "endurance": {
+      "badge": "Endurance Impact",
+      "headline": "Product Innovation at Endurance",
+      "description": "Leading product development and technical strategy at Endurance.",
+      "metrics": [
+        {
+          "value": "50K+",
+          "title": "Users Onboarded",
+          "description": "New users acquired through product improvements and optimized onboarding flows."
+        },
+        {
+          "value": "25%",
+          "title": "Retention Lift",
+          "description": "Increase in 30-day retention through product iterations and user research insights."
+        },
+        {
+          "value": "8",
+          "title": "Features Shipped",
+          "description": "Major product features launched, from ideation to release, with measurable user impact."
+        },
+        {
+          "value": "4.8/5",
+          "title": "App Store Rating",
+          "description": "User satisfaction score across iOS and Android platforms, with thousands of reviews."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "headline": "Let's work together",
+      "description": "Whether you need strategic guidance or hands-on product leadership, I'd love to hear about your challenges and explore how we can collaborate."
+    },
+    "form": {
+      "labels": {
+        "name": "Name",
+        "email": "Email",
+        "company": "Company/Organization",
+        "service": "Service Interested In",
+        "message": "Message"
+      },
+      "placeholders": {
+        "name": "Your full name",
+        "email": "your.email@example.com",
+        "company": "Your company name",
+        "message": "Tell me about your project, challenges, or how I can help..."
+      },
+      "serviceOptions": [
+        "Select a service",
+        "Advisory",
+        "Fractional CPO",
+        "Workshops & Training",
+        "Other"
+      ],
+      "submitButton": "Send Message",
+      "successMessage": "Thank you! Your message has been sent successfully. I'll get back to you soon."
+    },
+    "sidebar": {
+      "title": "Alternative Contact Methods",
+      "responseTime": {
+        "label": "Expected response time:",
+        "message": "I typically respond within 24-48 hours during weekdays. For urgent inquiries, please mention that in your message."
+      }
+    }
+  },
+  "analytics": {
+    "login": {
+      "title": "Analytics Dashboard",
+      "description": "Enter your admin password to access the analytics dashboard",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter admin password",
+      "submitButton": "Access Dashboard",
+      "errorMessage": "Incorrect password. Please try again.",
+      "note": "This is a password-protected admin area. Contact the site administrator if you need access."
+    },
+    "dashboard": {
+      "title": "Analytics Dashboard",
+      "subtitle": "Admin Only • Data updates every 30 seconds",
+      "lastUpdated": "Last updated:",
+      "sessionRemaining": "Session remaining:",
+      "refreshButton": "Refresh data",
+      "logoutButton": "Logout"
+    }
+  },
+  "common": {
+    "buttons": {
+      "learnMore": "Learn More",
+      "getStarted": "Get Started",
+      "viewAll": "View All",
+      "contactMe": "Contact Me",
+      "bookCall": "Book a Call",
+      "readMore": "Read More",
+      "seeMore": "See More",
+      "download": "Download",
+      "backToHome": "← Back to Home"
+    },
+    "labels": {
+      "new": "New",
+      "featured": "Featured",
+      "comingSoon": "Coming Soon",
+      "inProgress": "In Progress",
+      "completed": "Completed"
+    },
+    "placeholders": {
+      "searchPlaceholder": "Search...",
+      "emailPlaceholder": "Enter your email",
+      "namePlaceholder": "Enter your name"
+    },
+    "messages": {
+      "loading": "Loading...",
+      "error": "Something went wrong. Please try again.",
+      "success": "Success!",
+      "noResults": "No results found."
+    }
+  }
+}
+
