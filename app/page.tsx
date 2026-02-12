@@ -122,7 +122,7 @@ export default function LandingPage() {
                       src="/1-hero-headshot.jpeg"
                       alt={site.name}
                       fill
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                 </div>

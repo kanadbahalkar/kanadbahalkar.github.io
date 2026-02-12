@@ -83,13 +83,14 @@ export default function ResumePage() {
         "Validated product-market-fit through pilot cohorts and iterative curriculum design.",
         "Designed and shipped a structured speech evaluation framework.",
       ],
-      testimonial: {
-        quote: "Incredibly well-run program by Kanad! I took the program and within 2 months I was able to give a 10 minute speech in front of 100 people.",
-        authorName: "Paras Giri",
-        authorRole: "PhD Scientist",
-        authorCompany: "University of Toledo",
-        authorImage: "/testimonial-paras-giri.png"
-      },
+      testimonial: null,
+      // testimonial: {
+      //   quote: "Incredibly well-run program by Kanad! I took the program and within 2 months I was able to give a 10 minute speech in front of 100 people.",
+      //   authorName: "Paras Giri",
+      //   authorRole: "PhD Scientist",
+      //   authorCompany: "University of Toledo",
+      //   authorImage: "/testimonial-paras-giri.png"
+      // },
     },
     {
       company: "Google",
@@ -232,10 +233,10 @@ export default function ResumePage() {
   return (
     <div className="w-full min-h-screen relative bg-[#F7F5F3] flex flex-col">
       {/* Navigation */}
-      <Navigation />
+      {/* <Navigation /> */}
 
       {/* Main Content */}
-      <div className="flex-1 w-full max-w-[1060px] mx-auto px-4 sm:px-6 md:px-8 lg:px-0">
+      <div className="flex-1 w-full max-w-[1060px] mx-auto px-4 sm:px-6 md:px-8 lg:px-0 my-16">
         {/* Profile Header - Two Column Layout */}
         <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
@@ -248,7 +249,7 @@ export default function ResumePage() {
                   alt="Kanad Bahalkar"
                   width={96}
                   height={96}
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full object-top"
                 />
               </div>
 
@@ -545,7 +546,7 @@ export default function ResumePage() {
         </div>
 
         {/* Download Resume Button */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
+        {/* <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <h3 className="text-[#37322F] text-lg font-semibold mb-1">Download Resume</h3>
@@ -564,13 +565,13 @@ export default function ResumePage() {
               Download PDF
             </a>
           </div>
-        </div>
+        </div> */}
       </div>
 
       {/* Footer */}
-      <div className="w-full max-w-[1060px] mx-auto px-6 sm:px-8 md:px-12 lg:px-0">
+      {/* <div className="w-full max-w-[1060px] mx-auto px-6 sm:px-8 md:px-12 lg:px-0">
         <FooterSection />
-      </div>
+      </div> */}
     </div>
   )
 }
