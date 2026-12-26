@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "badge": "Agents",
+    "headline": "The agents I build and run",
+    "description": "Nine systems that handle grants, growth, content and errands. Each one hands its work to a person before anything goes public."
+  },
+  "diagram": {
+    "headline": "How they fit together",
+    "description": "Each system follows its own path, but they all pass through the same step: a person decides.",
+    "columns": { "trigger": "Starts", "steps": "Agents do", "gate": "A person decides", "next": "Then" },
+    "foundation": {
+      "label": "Shared foundation",
+      "items": ["Claude", "Gmail, Drive, Sheets", "Supabase", "Vercel", "Apify", "Canva"]
+    }
+  },
+  "agents": [
+    {
+      "name": "aarrrMetrics",
+      "status": "Prototype",
+      "description": "Points at a SaaS product and turns its features into tools and skills an AI agent can use. It keeps watching, and flags tools and help docs that a new release has made stale.",
+      "builtWith": "Python, Playwright, MCP, Claude",
+      "trigger": ["Product", "connected"],
+      "steps": [["Read app, API", "and help docs"], ["Merge into one", "feature list"]],
+      "gate": ["PM picks the", "features"],
+      "next": ["Generate tools", "and skills"],
+      "loop": "re-scans the product for changes"
+    },
+    {
+      "name": "Grant writer",
+      "status": "Live",
+      "description": "Runs a nonprofit's monthly grant cycle. It emails a shortlist of what's due, reads the team's replies, checks each funder's current rules, and drafts the approved applications.",
+      "builtWith": "Claude, Gmail, Supabase, Vercel",
+      "trigger": ["Monthly, then", "daily checks"],
+      "steps": [["Find grants due", "in 8 weeks"], ["Email the team", "a shortlist"]],
+      "gate": ["Team approves", "by email reply"],
+      "next": ["Verify and draft, one", "sub-agent per funder"]
+    },
+    {
+      "name": "LinkedIn desk",
+      "status": "Paused",
+      "description": "Keeps a nonprofit executive's LinkedIn on schedule. It queues only the posts they approved, pulls any they un-approve, and reports back what was delivered.",
+      "builtWith": "Claude, Supabase",
+      "trigger": ["Three times", "a day"],
+      "steps": [["Read drafts and approvals", "in the workspace"]],
+      "gate": ["Author approves", "each post"],
+      "next": ["Queue to publish,", "report delivery"]
+    },
+    {
+      "name": "Growth engine",
+      "status": "Paused",
+      "description": "SpeechFluence's outreach team. Separate agents find influencers, partner organizations and guest sessions, and draft the pitches. Others plan LinkedIn ads and review the funnel each week.",
+      "builtWith": "Claude, Gmail, Canva",
+      "trigger": ["Weekday", "mornings"],
+      "steps": [["Scout influencers,", "partners and events"], ["Draft the", "pitches"]],
+      "gate": ["Team reviews", "and sends"],
+      "next": ["Weekly review finds", "the bottleneck"]
+    },
+    {
+      "name": "Voice learner",
+      "status": "Paused",
+      "description": "Drafts SpeechFluence posts and Reddit replies, then compares each draft with the version I actually published. What it learns goes into the style guide it reads before the next draft.",
+      "builtWith": "Claude, Composio, Google Docs and Sheets",
+      "trigger": ["Every", "morning"],
+      "steps": [["Read the", "style guide"], ["Draft posts and", "Reddit replies"]],
+      "gate": ["I edit", "and post"],
+      "next": ["Compare my version", "with the draft"],
+      "loop": "updates the style guide"
+    },
+    {
+      "name": "Cadence",
+      "status": "On demand",
+      "description": "A LinkedIn ghostwriting team: an orchestrator and seven specialists that research, rank, write hooks, draft, edit and review strategy, all working from samples of my own writing.",
+      "builtWith": "Claude Code, LinkedIn API",
+      "trigger": ["When", "I ask"],
+      "steps": [["Research and", "rank topics"], ["Write", "hooks"], ["Draft", "and edit"]],
+      "gate": ["I pick topics,", "hooks and posts"],
+      "next": ["Publish to", "LinkedIn"]
+    },
+    {
+      "name": "Content researcher",
+      "status": "On demand",
+      "description": "Finds the week's viral posts about communication for product managers on Reddit, TikTok, Instagram and YouTube. It fact-checks each claim, then drafts the three strongest ideas.",
+      "builtWith": "Claude Managed Agents, Apify",
+      "trigger": ["When", "I ask"],
+      "steps": [["Find viral posts", "on 4 channels"], ["Fact-check", "the claims"], ["Draft the", "best three"]],
+      "gate": ["I review", "the report"]
+    },
+    {
+      "name": "Events scout",
+      "status": "Live",
+      "description": "Reads Eventbrite, Meetup, Luma and AllEvents for the week ahead in San Diego, then emails me ten professional events and ten fun ones, all free or under $20.",
+      "builtWith": "Claude cloud schedule, Python, Gmail",
+      "trigger": ["Sundays,", "8 AM"],
+      "steps": [["Scrape 4", "event sites"], ["Rank for my", "interests"], ["Email", "20 picks"]],
+      "gate": ["I choose", "where to go"]
+    },
+    {
+      "name": "Rental scout",
+      "status": "Paused",
+      "description": "Checks Craigslist and Zillow alert emails for beach rentals, measures the distance to the sand, and emails me only the new listings that fit.",
+      "builtWith": "Claude, Python, Gmail",
+      "trigger": ["On a", "schedule"],
+      "steps": [["Read listings", "and alerts"], ["Check price", "and distance"], ["Email new", "matches"]],
+      "gate": ["I decide what", "to visit"]
+    }
+  ]
+}
