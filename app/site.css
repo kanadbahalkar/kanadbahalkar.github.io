@@ -71,7 +71,6 @@
   .row > small { text-align: right; white-space: nowrap; }
   .row i { font: italic 400 20px var(--serif); color: var(--rust); }
   a.row:hover h3 { color: var(--rust); }
-  .row.numbered { grid-template-columns: 56px minmax(0, .8fr) minmax(0, 1.5fr); }
 
   .row.skills { grid-template-columns: 1fr 1.45fr; gap: 12px 72px; }
   .row.skills h3 { font-size: 27px; }
@@ -275,9 +274,7 @@
     .photo { position: static; width: 90%; height: auto; max-height: 504px; aspect-ratio: 1; margin: 20px auto 0; }
     .logos { gap: 14px 28px; font-size: 17px; padding-top: 8px; padding-bottom: 32px; }
     .head, .split, .nums, .offer, .faq, .contact, .points { grid-template-columns: minmax(0, 1fr); }
-    .row.numbered { grid-template-columns: 34px minmax(0, 1fr); gap: 6px 12px; padding: 22px 0; }
     .row h3 { font-size: 29px; }
-    .row.numbered p { grid-column: 2/-1; grid-row: 2; }
     .row.skills { grid-template-columns: minmax(0, 1fr); }
     .reviews { columns: 1; }
     .offer { padding: 32px 0; }

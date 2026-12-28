@@ -1,26 +1,4 @@
 {
-  "agents": [
-    {
-      "name": "Grant writer",
-      "summary": "Runs a nonprofit's monthly grant cycle, from finding what's due to drafting approved applications."
-    },
-    {
-      "name": "Events scout",
-      "summary": "Reads four event sites for the week ahead in San Diego and emails me twenty picks."
-    },
-    {
-      "name": "aarrrMetrics",
-      "summary": "Turns a SaaS product's features into tools and skills an AI agent can use."
-    },
-    {
-      "name": "Cadence",
-      "summary": "A LinkedIn ghostwriting team: an orchestrator and seven specialists, working from samples of my own writing."
-    },
-    {
-      "name": "Content researcher",
-      "summary": "Finds the week's viral posts on four channels, fact-checks each claim, and drafts the best three ideas."
-    }
-  ],
   "quotes": [
     {
       "quote": "Kanad's role at Knit Health was both essential and critical as he was leading our technology efforts to execute the product. The innovation proposed and executed by him led to Knit Health's acquisition by Google.",

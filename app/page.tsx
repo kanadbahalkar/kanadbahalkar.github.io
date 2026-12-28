@@ -2,7 +2,6 @@ import Link from "next/link"
 import Navigation from "@/components/navigation"
 import FooterSection from "@/components/footer-section"
 import home from "@/content/home.json"
-import { agentHref } from "@/lib/agents"
 import { getUserImpactContent } from "@/lib/content"
 
 export default function HomePage() {
@@ -55,25 +54,6 @@ export default function HomePage() {
         </section>
 
         <section>
-          <div className="split">
-            <h2>My <em>active agents</em></h2>
-            <p>Five of the ten systems I've built. Each one hands its work to a person before anything goes public.</p>
-          </div>
-          <ol className="rows">
-            {home.agents.map((agent, i) => (
-              <li key={agent.name}>
-                <Link className="row numbered" href={agentHref(agent.name)}>
-                  <i>{String(i + 1).padStart(2, "0")}</i>
-                  <h3>{agent.name}</h3>
-                  <p>{agent.summary}</p>
-                </Link>
-              </li>
-            ))}
-          </ol>
-          <Link className="more" href="/agents">See all agents <span aria-hidden="true">→</span></Link>
-        </section>
-
-        <section className="white">
           <h2 className="gap">Talks and interviews</h2>
           <div className="trio">
             {home.talks.map((talk) => (
@@ -90,7 +70,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section>
+        <section className="white">
           <div className="split">
             <h2>Three ways to work together</h2>
             <p>From strategic advice to hands-on leadership, pick the level of support that fits where you are.</p>
@@ -115,7 +95,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="faq white">
+        <section className="faq">
           <h2>Common questions</h2>
           <div>
             {home.faq.map((item) => (
