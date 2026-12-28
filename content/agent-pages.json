@@ -1,0 +1,424 @@
+{
+  "grant-writer": {
+    "problem": {
+      "title": "Grants are won on deadlines and details",
+      "text": "Every funder has its own dates, rules and questions, and they change from year to year. A small team can lose weeks to checking them before anyone writes a word. This agent does the checking and the first draft, so the team can spend its time on judgment."
+    },
+    "flow": [
+      { "main": { "kind": "agent", "title": "Kickoff agent", "note": "1st of the month, 8 AM" }, "left": { "kind": "tool", "title": "Funder list", "note": "Deadlines and priority", "dir": "in" }, "right": { "kind": "tool", "title": "Gmail", "note": "Emails the shortlist", "dir": "out" } },
+      { "main": { "kind": "person", "title": "Team replies", "note": "All, skip 3, ask $5,000" } },
+      { "main": { "kind": "agent", "title": "Reply checker", "note": "Daily, 1st to 21st" }, "right": { "kind": "tool", "title": "Monthly record", "note": "Decisions and results", "dir": "both" } },
+      { "group": "One sub-agent per funder, up to four at once", "ordered": true, "items": [
+        { "kind": "agent", "title": "Verify the rules", "note": "Funder's own website" },
+        { "kind": "agent", "title": "Size the request", "note": "Past grants, tax filings" },
+        { "kind": "agent", "title": "Draft application", "note": "Voice guide, saved text" } ] },
+      { "main": { "kind": "tool", "title": "Check and publish", "note": "Vercel" }, "right": { "kind": "tool", "title": "Grants website", "note": "Drafts and edits", "dir": "out" } },
+      { "main": { "kind": "person", "title": "Team edits and submits", "note": "The agent never submits" } },
+      { "main": { "kind": "off", "title": "Learning agent", "note": "Turns edits into rules" } }
+    ],
+    "loop": { "from": 6, "to": 3, "text": "The team's edits become rules for the next draft. This part is switched off for now." },
+    "steps": [
+      { "title": "Send the shortlist", "text": "On the first of the month, it emails the team every grant due in the next eight weeks, with the funder, deadline and grant size." },
+      { "title": "Read the replies", "text": "The team answers in plain words, like “skip 3” or “ask for $5,000.” The agent checks for replies each morning and turns them into decisions." },
+      { "title": "Verify each funder", "text": "One sub-agent per funder checks deadlines, eligibility and questions on the funder's own current pages. If the nonprofit isn't eligible, it says so and stops there." },
+      { "title": "Size the request", "text": "It looks at what the funder has given to first-time grantees, rather than relying on the published range." },
+      { "title": "Draft and hand off", "text": "It writes the application in the organization's voice, puts it on the team's grants website, and emails the team to say what's ready." }
+    ],
+    "decision": "The team decides twice. They choose which grants to pursue before any drafting starts, then edit and submit each application themselves.",
+    "limits": [
+      "Contact a funder or submit an application.",
+      "Act on anything in a reply that isn't an approval, a change or a note.",
+      "Touch an application the team has already submitted."
+    ]
+  },
+  "events-scout": {
+    "problem": {
+      "title": "Good events are scattered across too many sites",
+      "text": "The events worth going to are spread over several sites, mixed in with sales pitches and listings I'd never pick. I wanted one short email on Sunday with the week already sorted."
+    },
+    "flow": [
+      { "main": { "kind": "tool", "title": "Cloud schedule", "note": "Sundays, 8 AM" } },
+      { "group": "Python scraper: free or under $20, week ahead", "items": [
+        { "kind": "tool", "title": "Eventbrite" }, { "kind": "tool", "title": "Meetup" }, { "kind": "tool", "title": "Luma" }, { "kind": "tool", "title": "AllEvents" } ] },
+      { "main": { "kind": "agent", "title": "Ranking agent", "note": "10 professional, 10 fun" }, "left": { "kind": "tool", "title": "My interests", "note": "What I'm looking for", "dir": "in" }, "right": { "kind": "tool", "title": "Event pages", "note": "Checks key details", "dir": "both" } },
+      { "main": { "kind": "tool", "title": "Email builder", "note": "Python, fixed layout" }, "right": { "kind": "tool", "title": "Gmail", "note": "Sends the 20 picks", "dir": "out" } },
+      { "main": { "kind": "person", "title": "I choose where to go" } }
+    ],
+    "steps": [
+      { "title": "Collect", "text": "A script gathers the coming week's events around San Diego from Eventbrite, Meetup, Luma and AllEvents. It takes a minute or two." },
+      { "title": "Rank", "text": "Claude reads the list against my interests and picks ten professional events and ten fun ones, spread across the week and the city." },
+      { "title": "Double-check", "text": "When a price or time is unclear, it opens the event page. It also merges duplicates and drops free “seminars” that are really sales pitches." },
+      { "title": "Email", "text": "A second script puts the picks into the same layout every week, each with one line on why it fits, and Gmail delivers it." }
+    ],
+    "decision": "I read one email and choose where to go. Scripts handle the collecting and the layout, so Claude only does the part that needs judgment.",
+    "limits": [
+      "Register, book or buy anything.",
+      "Email anyone outside its fixed list.",
+      "Include an event that costs more than $20."
+    ]
+  },
+  "aarrrmetrics": {
+    "problem": {
+      "title": "AI agents can't use a product they don't understand",
+      "text": "To let an AI agent work inside a SaaS product, someone has to describe every feature as a tool, then keep those descriptions right after each release. aarrrMetrics does the describing and watches for changes."
+    },
+    "flow": [
+      { "group": "Reads the product", "items": [
+        { "kind": "tool", "title": "Web app", "note": "Pages, forms, buttons" }, { "kind": "tool", "title": "API spec", "note": "What the app can do" }, { "kind": "tool", "title": "Help docs", "note": "Split by heading" } ] },
+      { "main": { "kind": "tool", "title": "Feature list", "note": "Three sources merged" }, "right": { "kind": "tool", "title": "SQLite", "note": "A snapshot of each scan", "dir": "out" } },
+      { "main": { "kind": "person", "title": "PM picks the features", "note": "In the dashboard" } },
+      { "main": { "kind": "tool", "title": "Generator", "note": "One tool, one skill each" }, "left": { "kind": "agent", "title": "Claude", "note": "Optional: better wording", "dir": "in" } },
+      { "group": "What the customer gets", "items": [
+        { "kind": "tool", "title": "MCP server", "note": "Runs the tools" }, { "kind": "tool", "title": "Skills", "note": "When and how to use them" }, { "kind": "tool", "title": "Claude Code plugin", "note": "One install" } ] },
+      { "main": { "kind": "tool", "title": "Change monitor", "note": "Scans again on release" }, "right": { "kind": "tool", "title": "Findings", "note": "Outdated tools and docs", "dir": "out" } }
+    ],
+    "loop": { "from": 5, "to": 0, "text": "After a release, it scans the product again and compares the result with the last snapshot." },
+    "steps": [
+      { "title": "Read the product", "text": "It crawls the web app, reads the API spec and goes through the help center." },
+      { "title": "Merge into one list", "text": "The same feature often appears as a form, an API call and a help article. It matches them, so “Launch campaign” and “Create a campaign” become one entry." },
+      { "title": "Pick the features", "text": "A product manager reviews the list in a dashboard and ticks the features an agent should be able to use." },
+      { "title": "Generate", "text": "Each feature becomes a tool, plus a skill that explains when to use it, what to ask first and what to confirm." },
+      { "title": "Watch for changes", "text": "After a release it flags tools that no longer match the product, and help articles that mention buttons that are gone." }
+    ],
+    "decision": "A product manager chooses which features become tools and reviews every change it flags. It's a working prototype, tested so far on demo products.",
+    "limits": [
+      "Rewrite a tool or a help article on its own.",
+      "Run a tool that changes or deletes data without a confirmation.",
+      "Turn a feature into a tool that nobody picked."
+    ]
+  },
+  "cadence": {
+    "problem": {
+      "title": "Most AI posts sound like AI",
+      "text": "Asking one chatbot for a LinkedIn post gives you something anyone could have written. Cadence splits the job the way an editorial team would, and every writer on that team reads samples of my own work first."
+    },
+    "flow": [
+      { "main": { "kind": "agent", "title": "Orchestrator", "note": "Runs when I ask" }, "left": { "kind": "person", "title": "My own ideas", "note": "Optional", "dir": "in" } },
+      { "group": "Find topics", "ordered": true, "items": [
+        { "kind": "agent", "title": "Researcher", "note": "10 to 12 topics" }, { "kind": "agent", "title": "Topic ranker", "note": "Picks the top 8" } ] },
+      { "main": { "kind": "person", "title": "I pick the topics" } },
+      { "group": "Prepare", "ordered": true, "items": [
+        { "kind": "agent", "title": "Deep researchers", "note": "One per topic, in parallel" }, { "kind": "agent", "title": "Hook writer", "note": "Five hooks per topic" } ] },
+      { "main": { "kind": "person", "title": "I pick the hooks" } },
+      { "group": "Write in my voice", "ordered": true, "items": [
+        { "kind": "tool", "title": "Knowledge base", "note": "Profile, rules, samples" }, { "kind": "agent", "title": "Content writer", "note": "Drafts every post" }, { "kind": "agent", "title": "Style editor", "note": "Tightens each draft" } ] },
+      { "main": { "kind": "person", "title": "I approve each post", "note": "My feedback is saved" } },
+      { "main": { "kind": "tool", "title": "Publisher", "note": "LinkedIn API" }, "right": { "kind": "agent", "title": "Strategy analyzer", "note": "Reviews past posts", "dir": "out" } }
+    ],
+    "loop": { "from": 6, "to": 5, "text": "What I change or reject goes back into the rules the writers read." },
+    "steps": [
+      { "title": "Find topics", "text": "A researcher finds ten to twelve topics people are talking about. A ranker adds my own ideas and narrows the list to eight." },
+      { "title": "Go deeper", "text": "Each topic I choose gets its own researcher, all working at the same time, to find numbers, examples and angles." },
+      { "title": "Write the hooks", "text": "A hook writer offers five different opening lines per topic, and I choose one." },
+      { "title": "Draft and edit", "text": "A writer drafts every post using my profile, rules and writing samples. A separate editor then cuts filler and anything that sounds like AI." },
+      { "title": "Publish and learn", "text": "Approved posts are ordered into a calendar and published. A strategy analyzer can review what worked and what's missing." }
+    ],
+    "decision": "I choose the topics, choose the hooks, and approve, revise or drop every post. The run stops at each point until I answer.",
+    "limits": [
+      "Publish a post I haven't approved.",
+      "Skip a checkpoint.",
+      "Change my writing rules without asking me."
+    ]
+  },
+  "content-researcher": {
+    "problem": {
+      "title": "Viral claims are often wrong",
+      "text": "Popular posts show what people care about, but not whether it's true. This agent finds what's getting attention, checks the claim behind each post, and only then turns the best ideas into drafts."
+    },
+    "flow": [
+      { "main": { "kind": "agent", "title": "Research agent", "note": "Claude Managed Agents" }, "left": { "kind": "tool", "title": "Memory", "note": "Posts already used", "dir": "in" }, "right": { "kind": "tool", "title": "Apify", "note": "Runs the scrapers", "dir": "both" } },
+      { "group": "Top three posts per channel, last seven days", "items": [
+        { "kind": "tool", "title": "Reddit" }, { "kind": "tool", "title": "TikTok" }, { "kind": "tool", "title": "Instagram" }, { "kind": "tool", "title": "YouTube" } ] },
+      { "main": { "kind": "agent", "title": "Fact-check", "note": "One source per claim" }, "right": { "kind": "tool", "title": "Web search", "note": "Studies and surveys", "dir": "both" } },
+      { "main": { "kind": "agent", "title": "Choose ideas", "note": "12 headlines, best 3" } },
+      { "main": { "kind": "agent", "title": "Write drafts", "note": "LinkedIn post and reel" }, "right": { "kind": "tool", "title": "HTML report", "note": "Drafts and sources", "dir": "out" } },
+      { "main": { "kind": "person", "title": "I review and send" } }
+    ],
+    "loop": { "from": 3, "to": 0, "text": "Posts it uses are saved to memory, so the next run never repeats them." },
+    "steps": [
+      { "title": "Collect", "text": "It searches four channels at once for posts from the last seven days about communication for product managers, and keeps the top three from each." },
+      { "title": "Fact-check", "text": "It states each post's main claim in one line, then looks for a credible number that proves or disproves it." },
+      { "title": "Choose", "text": "It writes twelve headline ideas and picks the three with the best hook and the strongest proof. The other nine stay in the report as a backlog." },
+      { "title": "Draft", "text": "Each of the three becomes a LinkedIn post and a short video script, with a title and a caption." },
+      { "title": "Report", "text": "Everything goes into one page, with a link to the source behind every number." }
+    ],
+    "decision": "I read the report and decide what to use. The agent stops at the draft.",
+    "limits": [
+      "Post or email anything.",
+      "Invent a number. If it can't find a source, it marks the claim “unverified.”",
+      "Use the same source post twice."
+    ]
+  },
+  "linkedin-desk": {
+    "problem": {
+      "title": "Busy leaders post when they remember to",
+      "text": "An executive can write or approve a week of posts in one sitting. The hard part is getting each one out on the right morning, and being sure nothing goes out that they didn't approve. This desk handles that part."
+    },
+    "flow": [
+      { "main": { "kind": "person", "title": "Author approves a post" } },
+      { "main": { "kind": "tool", "title": "Shared workspace", "note": "Drafts and statuses" } },
+      { "main": { "kind": "agent", "title": "Sync agent", "note": "Three times a day" }, "right": { "kind": "tool", "title": "Pre-post checks", "note": "Length, blanks, photo", "dir": "both" } },
+      { "main": { "kind": "tool", "title": "Publishing queue", "note": "Supabase" } },
+      { "main": { "kind": "tool", "title": "Publisher", "note": "Checks every 10 minutes" }, "right": { "kind": "tool", "title": "LinkedIn", "note": "Posts at 7:30 AM", "dir": "out" } }
+    ],
+    "loop": { "from": 3, "to": 1, "text": "The agent writes each post's delivery status back to the workspace, so the author can see what went out." },
+    "steps": [
+      { "title": "Approve", "text": "The author reviews drafts in a shared workspace and approves the ones they like." },
+      { "title": "Check", "text": "Three times a day the agent reads the approvals. It holds back any post that still has a blank to fill, is too long, or uses a photo that isn't cleared." },
+      { "title": "Queue", "text": "Posts that pass join the publishing queue. If the author changes their mind, the agent takes the post back out." },
+      { "title": "Publish", "text": "A small, separate program posts each one at 7:30 AM on its day. The AI never touches LinkedIn directly." },
+      { "title": "Report back", "text": "The workspace shows whether each post is queued, posted or failed, with a link to the live post." }
+    ],
+    "decision": "The author approves every post, one at a time, and can withdraw an approval until the post goes out.",
+    "limits": [
+      "Change the words, the photo or the approval.",
+      "Publish to LinkedIn itself.",
+      "Retry a failed post. A person decides that."
+    ]
+  },
+  "growth-engine": {
+    "problem": {
+      "title": "Good outreach takes research, and research takes hours",
+      "text": "A pitch only works if it shows you know who you're writing to. For SpeechFluence, I split that work between agents that each look for one kind of partner, so the team starts the day with drafts to review."
+    },
+    "flow": [
+      { "main": { "kind": "tool", "title": "Schedule", "note": "Weekdays, about 7 AM" } },
+      { "group": "Outreach agents", "items": [
+        { "kind": "agent", "title": "Influencer scout", "note": "Creators" }, { "kind": "agent", "title": "Partner scout", "note": "Organizations" }, { "kind": "agent", "title": "Guest session scout", "note": "Communities and events" } ] },
+      { "main": { "kind": "tool", "title": "Gmail drafts", "note": "Up to 15 a day" }, "left": { "kind": "tool", "title": "Pitch templates", "note": "One per type", "dir": "in" }, "right": { "kind": "tool", "title": "Pipeline tracker", "note": "Replies and bookings", "dir": "out" } },
+      { "main": { "kind": "person", "title": "Team reviews and sends" } },
+      { "group": "Planning and review agents", "items": [
+        { "kind": "agent", "title": "LinkedIn ads manager", "note": "Daily advice" }, { "kind": "agent", "title": "Pipeline analyst", "note": "Weekly bottleneck" }, { "kind": "agent", "title": "Workshop producer", "note": "Weekly session prep" } ] },
+      { "main": { "kind": "person", "title": "Team makes the changes" } }
+    ],
+    "loop": { "from": 5, "to": 1, "text": "What the weekly review finds shapes where the outreach agents focus next." },
+    "steps": [
+      { "title": "Scout", "text": "Each weekday morning, three agents look for creators, partner organizations and communities that reach the right audience." },
+      { "title": "Draft", "text": "Each writes up to five pitches and saves them as Gmail drafts. Every pitch has to mention something specific about the person or group." },
+      { "title": "Brief", "text": "A daily briefing lists what was drafted, who replied and the one most important thing to do that day." },
+      { "title": "Advise on ads", "text": "A LinkedIn ads agent reads the latest results and recommends what to stop, keep or grow." },
+      { "title": "Review the week", "text": "On Mondays, an analyst names the single biggest bottleneck and one experiment to run. Another agent prepares the week's live sessions." }
+    ],
+    "decision": "People send every email and make every change to ads and budgets. The agents research, draft and recommend.",
+    "limits": [
+      "Send an email or contact anyone.",
+      "Spend money or change an ad.",
+      "Guess a missing number. It asks the team instead."
+    ]
+  },
+  "voice-learner": {
+    "problem": {
+      "title": "Fixing the same draft every day teaches the AI nothing",
+      "text": "Most people edit an AI draft, publish it, and get the same mistakes the next day. This system keeps both versions, works out what I changed, and applies the lesson the next time it writes."
+    },
+    "flow": [
+      { "main": { "kind": "agent", "title": "Writer", "note": "Every day, 7 AM" }, "left": { "kind": "tool", "title": "Style guide", "note": "One per channel", "dir": "in" }, "right": { "kind": "tool", "title": "Calendar and Reddit", "note": "Ideas and new posts", "dir": "in" } },
+      { "main": { "kind": "tool", "title": "Drafts", "note": "Google Docs and Sheets" } },
+      { "main": { "kind": "person", "title": "I edit and post", "note": "My version is kept too" } },
+      { "main": { "kind": "agent", "title": "Style evaluator", "note": "Compares both versions" }, "right": { "kind": "tool", "title": "Minimum evidence", "note": "Two or more edits", "dir": "both" } }
+    ],
+    "loop": { "from": 3, "to": 0, "text": "Lessons go into the style guide, which the writer reads before the next draft." },
+    "steps": [
+      { "title": "Read the guide", "text": "Each morning the writer loads the latest style guide for the channel it's writing for." },
+      { "title": "Draft", "text": "It writes the day's planned posts, plus replies to Reddit threads where the topic really fits. Everything is saved as a draft." },
+      { "title": "Edit and post", "text": "I rewrite what needs it and publish it myself. My version is saved next to the draft." },
+      { "title": "Compare", "text": "A second agent compares the two on length, opening line, tone, word choice and format, and looks for patterns that repeat." },
+      { "title": "Update the guide", "text": "Repeated patterns become short, concrete rules, like “open with the person's own phrase.” Each update is saved as a dated document." }
+    ],
+    "decision": "I edit and publish everything myself. Those edits are also what the system learns from.",
+    "limits": [
+      "Post anything.",
+      "Learn from a single edit. It needs at least two before it changes a rule.",
+      "Let a learned rule override the fixed ones, like no sales pitches in Reddit replies."
+    ]
+  },
+  "youtube-research-agent": {
+    "problem": {
+      "title": "Useful videos still get ignored",
+      "text": "Knowing a subject well doesn't mean anyone will click on a video about it. It's easy to spend a week on a topic nobody was looking for. This agent checks for demand first, and only then does the research."
+    },
+    "flow": [
+      { "main": { "kind": "agent", "title": "Demand check", "note": "Comes before any research" }, "right": { "kind": "tool", "title": "vidIQ", "note": "Searches, breakout videos", "dir": "in" } },
+      { "main": { "kind": "person", "title": "I choose the topic", "note": "Proven, reframe or unproven" } },
+      { "main": { "kind": "agent", "title": "Question map", "note": "Each one scored 0 to 3" } },
+      { "main": { "kind": "agent", "title": "Researcher", "note": "Every claim needs a link" }, "right": { "kind": "tool", "title": "Web sources", "note": "Graded A to D", "dir": "in" } },
+      { "main": { "kind": "agent", "title": "Outline", "note": "Order, minutes and links" }, "right": { "kind": "tool", "title": "Research brief", "note": "Saved as a document", "dir": "out" } },
+      { "main": { "kind": "person", "title": "I decide what gets scripted", "note": "The agent stops here" } }
+    ],
+    "loop": { "from": 3, "to": 2, "text": "Research always turns up better questions. They go back on the map before the outline starts." },
+    "steps": [
+      { "title": "Prove demand", "text": "It looks for videos that did far better than their own channel's average. It wants at least three, from at least two channels, before it calls a topic proven." },
+      { "title": "Look for the failures", "text": "It also searches for videos that used the same idea and flopped. In one run it found a channel with two near-identical career videos: one had 53,526 views and the other had 13." },
+      { "title": "Score the questions", "text": "It lists what a viewer would want to know and scores each question from 0 to 3. High scores get deep research. Zeros get cut." },
+      { "title": "Research with sources", "text": "Every claim carries a link and a grade for how far to trust it. Health, money, law and news need two good sources." },
+      { "title": "Build the outline", "text": "It puts the sections in order, gives each one a number of minutes, and writes the line that leads into the next." }
+    ],
+    "decision": "I choose the topic after seeing the evidence, and I can change the questions before the research starts. If a topic looks unproven, the agent says so and leaves the call to me.",
+    "limits": [
+      "Present a claim it couldn't source as a fact. Those go in a separate list.",
+      "Use a forum comment as evidence for anything except what people think.",
+      "Move on to the script before I've seen the outline."
+    ]
+  },
+  "admin-tasks-manager": {
+    "problem": {
+      "title": "The plan was too big to use",
+      "text": "My goals, habits and tasks lived in one spreadsheet that had grown past 7,000 rows. It was slow, and I could never see everything in one place. This agent turned it into a planner that opens on today."
+    },
+    "flow": [
+      { "main": { "kind": "person", "title": "I ask in plain words", "note": "Laundry, once a week" } },
+      { "main": { "kind": "agent", "title": "Tasks manager", "note": "Files, merges and tidies" }, "left": { "kind": "tool", "title": "Planning sheet", "note": "Goals and past weeks", "dir": "in" }, "right": { "kind": "tool", "title": "Linked notes", "note": "Goals, projects, routines", "dir": "both" } },
+      { "main": { "kind": "tool", "title": "Planner", "note": "Quarter, month, week, today" }, "right": { "kind": "tool", "title": "Monthly file", "note": "Saved on my laptop", "dir": "out" } },
+      { "main": { "kind": "person", "title": "I work through the day", "note": "Done, missed or moved" } },
+      { "main": { "kind": "tool", "title": "Rollover", "note": "Carries unfinished tasks" } }
+    ],
+    "loop": { "from": 4, "to": 2, "text": "Unfinished tasks move into the next week. Overdue ones stay at the top until I deal with them." },
+    "steps": [
+      { "title": "Learn how I plan", "text": "It read my planning sheet, from ten-year goals down to daily habits, and turned it into a set of linked notes it can look things up in." },
+      { "title": "Take requests", "text": "I tell it what I need in plain words. It adds each item as a one-off task, a weekly repeat or a daily habit." },
+      { "title": "Keep the list clean", "text": "It merges tasks that mean the same thing and clears out projects I've put on hold." },
+      { "title": "Show one day", "text": "The planner opens on a single timeline with today's habits and tasks in order. The week, month and quarter are one click away." },
+      { "title": "Carry work over", "text": "Whatever I don't finish rolls into the next week, so nothing has to be typed in again." }
+    ],
+    "decision": "I decide what matters and what's done. The agent files and tidies, but I tick things off, move them or drop them.",
+    "limits": [
+      "Mark a task as done for me.",
+      "Quietly drop something that's overdue.",
+      "Bring back a project I've paused before I ask for it."
+    ]
+  },
+  "customer-feedback-agent": {
+    "problem": {
+      "title": "Customers tell you what's wrong in ten places",
+      "text": "Sales hears it on calls, support reads it in tickets, and everyone else sees it in reviews. No one has time to read it all, so the loudest customer often wins. This agent would read everything and show which problems come up most."
+    },
+    "flow": [
+      {"main": {"kind": "agent", "title": "Collector", "note": "New feedback each week"}, "left": {"kind": "tool", "title": "Calls and tickets", "note": "Recordings, support desk", "dir": "in"}, "right": {"kind": "tool", "title": "Reviews", "note": "App stores, review sites", "dir": "in"}},
+      {"main": {"kind": "agent", "title": "Sorter", "note": "Groups by the real problem"}, "right": {"kind": "tool", "title": "Problem list", "note": "Past problems and counts", "dir": "both"}},
+      {"main": {"kind": "agent", "title": "Ranker", "note": "Customers, revenue, trend"}},
+      {"main": {"kind": "person", "title": "PM checks the ranking", "note": "Merge, split or reorder"}},
+      {"main": {"kind": "tool", "title": "Weekly brief", "note": "Top problems, with quotes"}}
+    ],
+    "loop": {"from": 3, "to": 1, "text": "The PM's corrections show it how to sort the next batch."},
+    "steps": [
+      {"title": "Collect", "text": "Each week it pulls in new calls, tickets and reviews, and removes personal details it doesn't need."},
+      {"title": "Find the problem", "text": "Customers ask for features. It looks for the problem behind each request, so “add an export button” and “I can't share this with my boss” can end up together."},
+      {"title": "Rank", "text": "It scores each problem by how many customers have it, how much they pay and whether it's growing."},
+      {"title": "Show the evidence", "text": "Every problem comes with real quotes and links to the original call or ticket, so anyone can check it."},
+      {"title": "Send the brief", "text": "After the PM approves the ranking, the team gets one page: the top problems, what's new and what's fading."}
+    ],
+    "decision": "The PM decides what goes on the roadmap. The agent ranks problems, and it can't see strategy, timing or what a fix would cost.",
+    "limits": [
+      "Invent or reword a customer quote.",
+      "Reply to a customer.",
+      "Add anything to the roadmap by itself."
+    ]
+  },
+  "competitor-watch-agent": {
+    "problem": {
+      "title": "You hear about it from a prospect first",
+      "text": "A competitor changes its pricing on a Tuesday, and your sales team finds out on a call two weeks later. Checking by hand works until everyone gets busy. This agent would check every weekday and speak up only when something matters."
+    },
+    "flow": [
+      {"main": {"kind": "agent", "title": "Watcher", "note": "Checks each weekday"}, "left": {"kind": "tool", "title": "Competitor pages", "note": "Pricing, product, updates", "dir": "in"}, "right": {"kind": "tool", "title": "Public signals", "note": "Reviews, job posts, news", "dir": "in"}},
+      {"main": {"kind": "tool", "title": "Comparison", "note": "Today against the last copy"}, "right": {"kind": "tool", "title": "Page history", "note": "Dated copies", "dir": "both"}},
+      {"main": {"kind": "agent", "title": "Analyst", "note": "What changed, why it matters"}},
+      {"main": {"kind": "person", "title": "PM decides", "note": "Act, watch or ignore"}},
+      {"main": {"kind": "tool", "title": "Weekly digest", "note": "Changes worth knowing"}, "right": {"kind": "tool", "title": "Sales notes", "note": "Updated once approved", "dir": "out"}}
+    ],
+    "loop": {"from": 3, "to": 2, "text": "Each change the PM ignores shows it what to leave out next time."},
+    "steps": [
+      {"title": "Watch", "text": "It visits a short list of competitor pages and public sources that the team chooses."},
+      {"title": "Compare", "text": "It saves a dated copy of each page and compares it with the last one, so it can show exactly what changed."},
+      {"title": "Explain", "text": "It says what the change could mean for your customers, pricing or roadmap, and how sure it is."},
+      {"title": "Ask", "text": "The PM marks each change: act on it, keep watching or ignore it."},
+      {"title": "Share", "text": "Approved changes go into a weekly digest and the notes sales uses on calls."}
+    ],
+    "decision": "The PM decides whether a change deserves a response. Most won't, and the agent should get quieter as it learns that.",
+    "limits": [
+      "Use a fake name or account to get into a competitor's product.",
+      "Report a guess about a competitor's plans as a fact.",
+      "Change the sales notes without approval."
+    ]
+  },
+  "metrics-monitor-agent": {
+    "problem": {
+      "title": "Dashboards show the drop, not the reason",
+      "text": "When signups fall 12%, the chart is the easy part. Someone still has to spend a morning checking releases, campaigns, tracking and holidays. This agent would do that first pass before the team sits down."
+    },
+    "flow": [
+      {"main": {"kind": "agent", "title": "Monitor", "note": "Compares with the usual range"}, "right": {"kind": "tool", "title": "Product analytics", "note": "Signups, usage, revenue", "dir": "in"}},
+      {"main": {"kind": "agent", "title": "Investigator", "note": "Splits by group and date"}, "right": {"kind": "tool", "title": "What else changed", "note": "Releases, ads, outages", "dir": "in"}},
+      {"main": {"kind": "agent", "title": "Explainer", "note": "Likely causes, in order"}},
+      {"main": {"kind": "tool", "title": "Alert", "note": "Slack, with the evidence"}},
+      {"main": {"kind": "person", "title": "PM confirms the cause", "note": "Or rules it out"}, "right": {"kind": "tool", "title": "Cause log", "note": "What it turned out to be", "dir": "out"}}
+    ],
+    "loop": {"from": 4, "to": 1, "text": "Confirmed causes go in the log, and the investigator checks those first next time."},
+    "steps": [
+      {"title": "Know what's normal", "text": "It learns the usual range for each metric, including weekends and seasons, so ordinary ups and downs stay quiet."},
+      {"title": "Check the data first", "text": "Before blaming the product, it checks whether tracking broke or data arrived late."},
+      {"title": "Narrow it down", "text": "It splits the change by plan, device, country and signup date to find where it's coming from."},
+      {"title": "Match it to events", "text": "It lines the change up with releases, campaigns, price changes and outages from the same days."},
+      {"title": "Explain it", "text": "It sends the most likely causes in order, with a chart for each and a note on what it couldn't rule out."}
+    ],
+    "decision": "The PM confirms the cause and decides what to do. Two things happening on the same day isn't proof, so the agent says “likely” until a person agrees.",
+    "limits": [
+      "Call something the cause just because the timing matches.",
+      "Hide a change it can't explain.",
+      "Edit the data or roll back a release."
+    ]
+  },
+  "launch-agent": {
+    "problem": {
+      "title": "The feature ships, and the paperwork doesn't",
+      "text": "Release notes get written at the last minute, help docs lag by weeks, and sales finds out from a customer. Each one also describes the feature a little differently. This agent would draft all three at once, from one set of facts."
+    },
+    "flow": [
+      {"main": {"kind": "agent", "title": "Release reader", "note": "What changed for customers"}, "left": {"kind": "tool", "title": "Shipped work", "note": "Tickets and code changes", "dir": "in"}, "right": {"kind": "tool", "title": "Product specs", "note": "Why it was built", "dir": "in"}},
+      {"main": {"kind": "person", "title": "PM approves the facts", "note": "What shipped, who gets it"}},
+      {"group": "Drafted at the same time, from the same facts", "items": [{"kind": "agent", "title": "Release notes", "note": "For customers"}, {"kind": "agent", "title": "Help docs", "note": "New and outdated pages"}, {"kind": "agent", "title": "Sales brief", "note": "Who it's for, likely questions"}]},
+      {"main": {"kind": "agent", "title": "Consistency check", "note": "Same names, dates and claims"}},
+      {"main": {"kind": "person", "title": "Owners edit and publish", "note": "Marketing, support, sales"}}
+    ],
+    "steps": [
+      {"title": "Read the release", "text": "It goes through finished tickets, code changes and specs, and lists what customers will notice."},
+      {"title": "Agree on the facts", "text": "The PM corrects that list: what shipped, who gets it, when, and what it doesn't do yet."},
+      {"title": "Draft all three", "text": "Three writers work from the approved list. Each one knows its reader: a customer, someone stuck, or a salesperson."},
+      {"title": "Find outdated docs", "text": "It searches the help center for pages the release makes wrong, and suggests the edits."},
+      {"title": "Check they match", "text": "A last pass compares the drafts, so names, dates, prices and limits agree everywhere."}
+    ],
+    "decision": "People decide twice. The PM approves the facts before anything is written, and each team edits and publishes its own piece.",
+    "limits": [
+      "Publish anything.",
+      "Promise a feature or date that isn't in the approved facts.",
+      "Leave out a known limit to make the launch sound better."
+    ]
+  },
+  "roadmapping-agent": {
+    "problem": {
+      "title": "Nothing slips all at once",
+      "text": "A date moves by a few days, then a week, and by the time it's on a slide it's a surprise. The signs were in the work tracker all along. This agent would look every week and raise them while there's still time to act."
+    },
+    "flow": [
+      {"main": {"kind": "agent", "title": "Tracker", "note": "Compares plan and progress"}, "left": {"kind": "tool", "title": "Roadmap", "note": "Goals and dates", "dir": "in"}, "right": {"kind": "tool", "title": "Work tracker", "note": "Status, blockers, estimates", "dir": "in"}},
+      {"main": {"kind": "agent", "title": "Risk check", "note": "What's slipping, what it blocks"}},
+      {"main": {"kind": "person", "title": "Leads confirm", "note": "Right, wrong or already fixed"}},
+      {"main": {"kind": "agent", "title": "Board writer", "note": "Drafts the update"}, "right": {"kind": "tool", "title": "Last update", "note": "What was promised", "dir": "in"}},
+      {"main": {"kind": "person", "title": "CPO edits and sends", "note": "The agent never sends"}}
+    ],
+    "loop": {"from": 2, "to": 1, "text": "When a lead says a flag is wrong, it adjusts what it counts as slipping."},
+    "steps": [
+      {"title": "Compare", "text": "Each Friday it checks every roadmap item against the real work: what's done, what's stuck and what grew."},
+      {"title": "Flag early", "text": "It points out work that's likely to miss its date, why it thinks so, and what else depends on it."},
+      {"title": "Ask the leads", "text": "Each lead confirms or corrects the flag before anyone above them sees it."},
+      {"title": "Offer options", "text": "For a confirmed slip, it lays out the choices: cut scope, move the date or move people."},
+      {"title": "Draft the update", "text": "It writes the board update from confirmed facts, and compares it with what the last one promised."}
+    ],
+    "decision": "Leads confirm what's slipping, and the CPO chooses what to do about it. The CPO also edits and sends the board update.",
+    "limits": [
+      "Change a date or a priority.",
+      "Name or score a person for a delay.",
+      "Send anything to the board."
+    ]
+  }
+}

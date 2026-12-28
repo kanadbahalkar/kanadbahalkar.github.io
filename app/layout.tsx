@@ -2,6 +2,8 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Inter, Instrument_Serif } from "next/font/google"
 import "./globals.css"
+import "./site.css"
+import { SITE_URL } from "@/lib/site"
 
 const inter = Inter({
   subsets: ["latin"],
@@ -14,6 +16,7 @@ const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
   variable: "--font-instrument-serif",
   weight: ["400"],
+  style: ["normal", "italic"],
   display: "swap",
   preload: true,
 })
@@ -33,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://kanadbahalkar.com",
+    url: SITE_URL,
     title: "Kanad Bahalkar | Fractional CPO & AI Product Leadership",
     description: "Empowering seed-stage founders with strategic AI product leadership. Building products from 0 to 1.",
     siteName: "Kanad Bahalkar",
@@ -42,7 +45,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Kanad Bahalkar | Fractional CPO & AI Product Leadership",
     description: "Empowering seed-stage founders with strategic AI product leadership. Building products from 0 to 1.",
-    creator: "@[your-twitter-handle]",
   },
   robots: {
     index: true,
@@ -69,14 +71,6 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${instrumentSerif.variable} antialiased`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-        />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400&display=swap" />
-        
         {/* Google Analytics */}
         {gaId && (
           <>

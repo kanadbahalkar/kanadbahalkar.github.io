@@ -215,7 +215,7 @@
       "description": "Trusted by thousands of users and leading companies to build better products and drive meaningful results.",
       "metrics": [
         {
-          "value": "10,000,000",
+          "value": "10M+",
           "title": "Users Impacted",
           "description": "Active users across products I've built and launched, from startups to enterprise solutions."
         },
@@ -373,6 +373,7 @@
       },
       {
         "event": "Podcast",
+        "source": "The Ignite Podcast",
         "title": "Ignite Startups: Kanad Bahalkar's Revolutionary Approach to Video Marketing with Potion",
         "date": "Apr 2024",
         "description": "In this episode of the Ignite podcast, host Brian Bell welcomes Kanad Bahalkar, founder of Potion and former engineer at Google and Endurance. The episode kicks off with Brian expressing his appreciation for the intimate and focused conversations enabled by the podcast format, which he compares to a form of meditation. Kanad echoes the sentiment, noting how such deep engagement contrasts with the often superficial interactions at social events.",
@@ -421,90 +422,92 @@
       },
       {
         "event": "News",
+        "source": "Biz Community",
         "title": "Kanad Bahalkar built the new weapon for sales teams: Potion's AI Video Outreach Solution",
         "date": "Nov 2022",
         "description": "News coverage about Potion's AI video outreach solution and its impact on sales teams.",
-        "image": "/media-news-biz-community.jpg",
+        "image": "/media-thumb-news-biz-community.webp",
         "link": "https://www.bizcommunity.com/Article/196/20/233781.html"
       },
       {
         "event": "News",
+        "source": "ACCESS Newswire",
         "title": "Potion Launches, Aims to Use Generative AI to Mass-Create Personalized Videos",
         "date": "Mar 2023",
         "description": "Coverage of Potion's launch and its innovative use of generative AI for personalized video creation.",
-        "image": "/media-news-access-newswire.png",
+        "image": "/media-thumb-news-access-newswire.webp",
         "link": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/potion-launches-aims-to-use-generative-ai-to-mass-create-personal-746335"
       },
       {
         "event": "News",
+        "source": "Yahoo Finance",
         "title": "Potion Launches, Aims to Use Generative AI to Mass-Create Personalized Videos",
-        "date": "Sep 2022",
+        "date": "Mar 2023",
         "description": "Finance news coverage of Potion's launch and generative AI capabilities for personalized video creation.",
-        "image": "/media-news-yahoo-finance.png",
+        "image": "/media-thumb-news-yahoo-finance.webp",
         "link": "https://finance.yahoo.com/news/potion-launches-aims-generative-ai-213000792.html"
       },
       {
         "event": "News",
+        "source": "Daily Caller",
         "title": "For Co-founder of Potion, Kanad Bahalkar, AI is the Solution for Scalability Problems in the Sales Tech Industry",
         "date": "Oct 2022",
         "description": "Interview with Kanad Bahalkar about how AI solves scalability challenges in the sales technology industry.",
-        "image": "/media-news-daily-caller.webp",
+        "image": "/media-thumb-news-daily-caller.webp",
         "link": "https://dailycaller.com/2022/10/11/for-co-founder-of-potion-kanad-bahalkar-ai-is-the-solution-for-scalability-problems-in-the-sales-tech-industry/"
       },
       {
         "event": "News",
+        "source": "International Business Times",
         "title": "Potion's Founder Kanad Bahalkar: Using Artificial Intelligence to Change the Way Sales are Made",
         "date": "Oct 2022",
         "description": "Profile piece on Kanad Bahalkar and how Potion is revolutionizing sales through artificial intelligence.",
-        "image": "/media-news-international-business-times.webp",
+        "image": "/media-thumb-news-international-business-times.webp",
         "link": "https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026"
       },
       {
         "event": "News",
+        "source": "Globee Awards",
         "title": "Globee Awards Recognition",
         "date": "May 2023",
         "description": "Recognition and awards received by Kanad Bahalkar at the Globe Awards.",
-        "image": "/media-news-globeeawards.png",
+        "image": "/media-thumb-news-globeeawards.webp",
         "link": "https://globeeawards.com/kanad-bahalkar/"
       },
       {
         "event": "Blog Feature",
-        "title": "Journey from a UX Engineer to Startup Founder",
-        "date": "July 2022",
-        "description": "Feature story on Kanad Bahalkar's journey from UX engineer to startup founder, sharing insights and lessons learned.",
-        "image": "/media-blog-exaltitude.png",
-        "link": "https://www.exaltitude.io/blogs/journey-from-a-ux-engineer-to-startup-founder"
-      },
-      {
-        "event": "Blog Feature",
+        "source": "Coditude",
         "title": "Revolutionizing Email Outreach with a Cutting-Edge Video Solution",
         "date": "Dec 2023",
         "description": "Case study on how Potion revolutionized email outreach with innovative video solutions for sales teams.",
-        "image": "/media-blog-coditude.png",
+        "image": "/media-thumb-blog-coditude.webp",
         "link": "https://www.coditude.com/case-studies/revolutionizing-email-outreach-with-a-cutting-edge-video-solution/"
       },
       {
         "event": "Writeups",
+        "source": "LinkedIn",
         "title": "16 Essential Video Analytics Metrics To Track",
         "date": "Feb 2024",
         "description": "Understanding the analytics metrics behind your videos is like having a secret weapon in your digital arsenal. This comprehensive guide explores the essential video analytics metrics to track for your next campaign.",
-        "image": "/media-blog-linkedin.png",
+        "image": "/media-thumb-blog-linkedin.webp",
         "link": "https://www.linkedin.com/pulse/16-essential-video-analytics-metrics-you-simply-cant-ignore-bahalkar-gwcgc/"
       },
       {
         "event": "Writeups",
+        "source": "HackerNoon",
         "title": "Generative Media: Why Audio & Video Generation is Tech's Next Big Leap",
         "date": "Nov 2022",
         "description": "Exploring why audio and video generation represents technology's next major advancement, diving into the potential of generative media and its impact on the future of content creation.",
-        "image": "/media-blog-hackernoon.png",
+        "image": "/media-thumb-blog-hackernoon.webp",
         "link": "https://hackernoon.com/generative-media-why-audio-and-video-generation-is-techs-next-big-leap"
       },
       {
         "event": "Writeups",
+        "source": "Authority Magazine",
         "title": "Kanad Bahalkar Of Potion On Mastering the Art of Remote Selling in a Post-Pandemic World",
         "date": "May 2024",
         "description": "An in-depth interview with Kanad Bahalkar sharing insights on mastering remote selling strategies and adapting sales approaches in the post-pandemic business landscape.",
-        "image": "/media-blog-authority-magazine.png",
+        "image": "/media-thumb-blog-authority-magazine.webp",
         "link": "https://medium.com/authority-magazine/kanad-bahalkar-of-potion-on-mastering-the-art-of-remote-selling-in-a-post-pandemic-world-f642334ad24f"
       }
     ]

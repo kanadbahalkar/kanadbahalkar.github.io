@@ -1,9 +1,12 @@
-"use client"
+import type { ReactNode } from "react"
+import type { Metadata } from "next"
+import Person from "@/components/person"
+import { LINKEDIN_URL } from "@/lib/site"
 
-import React from "react"
-import Image from "next/image"
-import Navigation from "@/components/navigation"
-import FooterSection from "@/components/footer-section"
+export const metadata: Metadata = {
+  title: "Resume | Kanad Bahalkar",
+  description: "15+ years of product leadership across high-impact software, AI products, and go-to-market platforms.",
+}
 
 // Company logo mapping
 const companyLogos: Record<string, string> = {
@@ -40,7 +43,7 @@ interface Experience {
   website?: string
   note?: string
   logo: string
-  bullets: (string | React.ReactNode)[]
+  bullets: (string | ReactNode)[]
   testimonial: Testimonial | null
 }
 
@@ -50,7 +53,8 @@ export default function ResumePage() {
       company: "Potion",
       role: "CEO, Founder",
       location: "San Francisco, CA",
-      period: "Feb 2021 - Present",
+      period: "Feb 2021 - Mar 2026",
+      note: "Acquired",
       website: "sendpotion.com",
       logo: companyLogos["Potion"],
       bullets: [
@@ -79,7 +83,7 @@ export default function ResumePage() {
       logo: companyLogos["SpeechFluence"],
       bullets: [
         "Built and launched a communication coaching platform for ESL engineers.",
-        <><strong>100+ members</strong> participate in weekly public speaking group practice sessions.</>,
+        <><strong>100+ members</strong> participated in weekly public speaking group practice sessions.</>,
         "Validated product-market-fit through pilot cohorts and iterative curriculum design.",
         "Designed and shipped a structured speech evaluation framework.",
       ],
@@ -109,7 +113,6 @@ export default function ResumePage() {
         authorName: "Alicia Korn",
         authorRole: "Senior UX Designer",
         authorCompany: "Google",
-        authorImage: "/placeholder-user.jpg"
       },
       // testimonial: {
       //   quote: "Kanad is a breeze to work with. His proactive nature, coupled with his unique insight made and ability to break things down to simple steps made him valuable teammate that we looked to for a myriad of complex challenges.",
@@ -230,348 +233,105 @@ export default function ResumePage() {
     ai: ["Generative AI", "Video Synthesis", "Personalization Systems", "Data Pipelines", "Prompt Engineering", "LLM Training", "RAG"],
   }
 
+  const skillGroups = [
+    { label: "Languages", items: skills.languages },
+    { label: "Frameworks & Tools", items: skills.frameworks },
+    { label: "Product & Design", items: skills.product },
+    { label: "AI", items: skills.ai },
+  ]
+
   return (
-    <div className="w-full min-h-screen relative bg-[#F7F5F3] flex flex-col">
-      {/* Navigation */}
-      {/* <Navigation /> */}
-
-      {/* Main Content */}
-      <div className="flex-1 w-full max-w-[1060px] mx-auto px-4 sm:px-6 md:px-8 lg:px-0 my-16">
-        {/* Profile Header - Two Column Layout */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
-            {/* Left Section - Photo and Name/Location */}
-            <div className="flex flex-row gap-6 items-center">
-              {/* Profile Picture */}
-              <div className="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden flex-shrink-0">
-                <Image
-                  src="/1-hero-headshot.jpeg"
-                  alt="Kanad Bahalkar"
-                  width={96}
-                  height={96}
-                  className="object-cover w-full h-full object-top"
-                />
-              </div>
-
-              {/* Name and Location */}
-              <div className="flex flex-col">
-                <h1 className="text-[#37322F] text-2xl md:text-3xl lg:text-4xl font-bold mb-2">
-                  Kanad Bahalkar
-                </h1>
-                <p className="text-[#37322F] text-base md:text-lg font-normal">
-                  San Diego, CA, USA
-                </p>
-              </div>
-            </div>
-
-            {/* Right Column - Contact Info */}
-            <div className="flex flex-col items-start md:items-end md:justify-center gap-1 text-[#37322F]">
-              <a href="mailto:kanadbahalkar@gmail.com" className="underline hover:opacity-70 transition-opacity flex items-center gap-2">
-                <Image src="/icon-email.png" alt="Email" width={20} height={20} className="flex-shrink-0" unoptimized />
-                <span>kanadbahalkar@gmail.com</span>
-              </a>
-              <a href="https://linkedin.com/in/kanadbahalkar" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70 transition-opacity flex items-center gap-2">
-                <Image src="/icon-linkedin.svg" alt="LinkedIn" width={20} height={20} className="flex-shrink-0" unoptimized />
-                <span>linkedin.com/in/kanadbahalkar</span>
-              </a>
-              <a href="https://github.com/kanadbahalkar" target="_blank" rel="noopener noreferrer" className="underline hover:opacity-70 transition-opacity flex items-center gap-2">
-                <Image src="/icon-github.svg" alt="GitHub" width={20} height={20} className="flex-shrink-0" unoptimized />
-                <span>github.com/kanadbahalkar</span>
-              </a>
-            </div>
+    <div className="site">
+      <header className="top">
+        <div className="head">
+          <div>
+            <h1>Kanad Bahalkar</h1>
+            <p className="mt-6">San Diego, CA, USA</p>
+          </div>
+          <div className="links">
+            <a href="mailto:kanadbahalkar@gmail.com">kanadbahalkar@gmail.com</a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/kanadbahalkar" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>
+      </header>
 
-        {/* Summary Section */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            <p className="text-[#37322F] leading-relaxed">
-              <strong>15+ years of product leadership</strong> across high-impact software, AI products, and go-to-market platforms.
-            </p>
-            <p className="text-[#37322F] leading-relaxed">
-              Deep <strong>cross-functional expertise</strong> spanning engineering, UX, and data to deliver enterprise-ready products.
-            </p>
-            <p className="text-[#37322F] leading-relaxed">
-              Proven track record of driving AI innovation and <strong>scaling early-stage ventures to $1MM+ ARR</strong>.
-            </p>
-          </div>
-        </div>
+      <main>
+        <section className="points" aria-label="Summary">
+          <p><strong>15+ years of product leadership</strong> across high-impact software, AI products, and go-to-market platforms.</p>
+          <p>Deep <strong>cross-functional expertise</strong> spanning engineering, UX, and data to deliver enterprise-ready products.</p>
+          <p>Proven track record of driving AI innovation and <strong>scaling early-stage ventures to $1MM+ ARR</strong>.</p>
+        </section>
 
-        {/* Experience Section */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <h2 className="text-[#37322F] text-2xl md:text-3xl font-semibold font-serif mb-6 pb-4 border-b border-[rgba(55,50,47,0.12)]">
-            Experience
-          </h2>
-          
-          <div className="space-y-6">
-            {experiences.map((exp, index) => (
-              <div key={index} className="flex gap-4 pb-6 last:pb-0 border-b border-[rgba(55,50,47,0.08)] last:border-b-0">
-                {/* Company Logo */}
-                <div className="flex-shrink-0">
-                  <div className="w-16 h-16 rounded-md overflow-hidden bg-white flex items-center justify-center">
-                    {exp.logo ? (
-                      exp.logo.endsWith('.svg') ? (
-                        <img
-                          src={exp.logo}
-                          alt={exp.company}
-                          className="w-full h-full object-contain p-1"
-                        />
-                      ) : (
-                        <Image
-                          src={exp.logo}
-                          alt={exp.company}
-                          width={64}
-                          height={64}
-                          className="object-contain w-full h-full"
-                          unoptimized
-                        />
-                      )
-                    ) : (
-                      <div className="w-full h-full bg-gradient-to-br from-[#37322F] to-[#605A57] flex items-center justify-center">
-                        <span className="text-white text-base font-semibold">
-                          {exp.company.charAt(0)}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-                </div>
+        <section>
+          <h2 className="gap">Experience</h2>
+          {experiences.map((job) => (
+            <article key={job.company} className="offer job">
+              <div>
+                <img className="logo" src={job.logo} alt="" />
+                <h3>{job.company}</h3>
+                <b>{job.role}</b>
+                <small>{job.period}, {job.location}</small>
+                {job.note && <small>{job.note}</small>}
+                {job.website && <small className="linked"><a href={`https://${job.website}`} target="_blank" rel="noopener noreferrer">{job.website}</a></small>}
+              </div>
+              <div>
+                <ul className="bullets">
+                  {job.bullets.map((bullet, i) => <li key={i}>{bullet}</li>)}
+                </ul>
+                {job.testimonial && (
+                  <figure>
+                    <p>“{job.testimonial.quote}”</p>
+                    <Person
+                      name={job.testimonial.authorName}
+                      role={[job.testimonial.authorRole, job.testimonial.authorCompany].filter(Boolean).join(", ")}
+                      image={job.testimonial.authorImage}
+                    />
+                  </figure>
+                )}
+              </div>
+            </article>
+          ))}
+        </section>
 
-                {/* Experience Details */}
-                <div className="flex-1">
-                  <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-2 mb-2">
-                    <div>
-                      <h3 className="text-[#37322F] text-lg md:text-xl font-semibold font-sans">
-                        {exp.role}
-                      </h3>
-                      <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-[#37322F] font-medium">{exp.company}</span>
-                        {exp.note && (
-                          <span className="text-xs px-2 py-0.5 bg-[rgba(239,68,68,0.15)] rounded text-[#DC2626]">
-                            {exp.note}
-                          </span>
-                        )}
-                        {exp.website && (
-                          <a href={`https://${exp.website}`} target="_blank" rel="noopener noreferrer" className="hover:underline text-sm">
-                            {exp.website}
-                          </a>
-                        )}
-                      </div>
-                      <p className="text-[#605A57] text-sm mt-1">
-                        {exp.location} · {exp.period}
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <ul className="mt-3 space-y-2">
-                    {exp.bullets.map((bullet, bulletIndex) => (
-                      <li key={bulletIndex} className="flex items-start gap-1 text-[#605A57] text-sm md:text-base leading-relaxed">
-                        <span className="text-[#37322F] flex-shrink-0 self-center">•</span>
-                        <span>{typeof bullet === 'string' ? bullet : bullet}</span>
-                      </li>
-                    ))}
-                  </ul>
+        <section className="white">
+          <h2 className="gap">Education</h2>
+          {education.map((school) => (
+            <article key={school.institution} className="offer job">
+              <div>
+                <img className="logo" src={school.logo} alt="" />
+                <h3>{school.institution}</h3>
+              </div>
+              <div>
+                <b>{school.degree}</b>
+                <small>{school.period}, {school.location}</small>
+              </div>
+            </article>
+          ))}
+        </section>
 
-                  {/* Testimonial Section */}
-                  {exp.testimonial && (
-                    <div className="mt-4 pt-4">
-                      <div className="bg-[rgba(55,50,47,0.04)] rounded-lg p-4">
-                        <p className="text-[#37322F] text-sm md:text-base italic leading-relaxed mb-2">
-                          "{exp.testimonial?.quote}"
-                        </p>
-                        <div className="flex items-center gap-2">
-                          {exp.testimonial?.authorImage && (
-                            <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0">
-                              <Image
-                                src={exp.testimonial.authorImage}
-                                alt={exp.testimonial?.authorName || "Author"}
-                                width={32}
-                                height={32}
-                                className="object-cover w-full h-full"
-                                unoptimized
-                              />
-                            </div>
-                          )}
-                          <div className="flex flex-col">
-                            <span className="text-[#37322F] text-sm font-semibold">
-                              {exp.testimonial?.authorName}
-                            </span>
-                            {exp.testimonial?.authorRole && (
-                              <span className="text-[#605A57] text-xs">
-                                {exp.testimonial.authorRole}
-                                {exp.testimonial?.authorCompany && `, ${exp.testimonial.authorCompany}`}
-                              </span>
-                            )}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  )}
-                </div>
+        <section>
+          <h2 className="gap">Technical skills</h2>
+          <div className="rows">
+            {skillGroups.map((group) => (
+              <div key={group.label} className="row skills">
+                <h3>{group.label}</h3>
+                <p>{group.items.join(", ")}</p>
               </div>
             ))}
           </div>
-        </div>
+        </section>
 
-        {/* Education Section */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <h2 className="text-[#37322F] text-2xl md:text-3xl font-semibold font-serif mb-6 pb-4 border-b border-[rgba(55,50,47,0.12)]">
-            Education
-          </h2>
-          
-          <div className="space-y-6">
-            {education.map((edu, index) => (
-              <div key={index} className="flex gap-4 pb-6 last:pb-0 border-b border-[rgba(55,50,47,0.08)] last:border-b-0">
-                {/* Institution Logo */}
-                <div className="flex-shrink-0">
-                  <div className="w-16 h-16 rounded-md overflow-hidden bg-white flex items-center justify-center">
-                    {edu.logo ? (
-                      edu.logo.endsWith('.svg') ? (
-                        <img
-                          src={edu.logo}
-                          alt={edu.institution}
-                          className="w-full h-full object-contain p-1"
-                        />
-                      ) : (
-                        <Image
-                          src={edu.logo}
-                          alt={edu.institution}
-                          width={64}
-                          height={64}
-                          className="object-contain w-full h-full"
-                          unoptimized
-                        />
-                      )
-                    ) : (
-                      <div className="w-full h-full bg-gradient-to-br from-[#37322F] to-[#605A57] flex items-center justify-center">
-                        <span className="text-white text-base font-semibold">
-                          {edu.institution.charAt(0)}
-                        </span>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* Education Details */}
-                <div className="flex-1">
-                  <h3 className="text-[#37322F] text-lg md:text-xl font-semibold font-sans mb-1">
-                    {edu.degree}
-                  </h3>
-                  <p className="text-[#37322F] font-medium mb-1">{edu.institution}</p>
-                  <p className="text-[#605A57] text-sm">
-                    {edu.location} · {edu.period}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Skills Section */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <h2 className="text-[#37322F] text-2xl md:text-3xl font-semibold font-serif mb-6 pb-4 border-b border-[rgba(55,50,47,0.12)]">
-            Technical Skills
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div>
-              <h3 className="text-[#37322F] font-semibold mb-3">Languages</h3>
-              <div className="flex flex-wrap gap-2">
-                {skills.languages.map((skill, index) => (
-                  <span key={index} className="px-3 py-1.5 bg-[rgba(55,50,47,0.08)] rounded-full text-[#37322F] text-sm font-medium">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-            
-            <div>
-              <h3 className="text-[#37322F] font-semibold mb-3">Frameworks & Tools</h3>
-              <div className="flex flex-wrap gap-2">
-                {skills.frameworks.map((skill, index) => (
-                  <span key={index} className="px-3 py-1.5 bg-[rgba(55,50,47,0.08)] rounded-full text-[#37322F] text-sm font-medium">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-            
-            <div>
-              <h3 className="text-[#37322F] font-semibold mb-3">Product & Design</h3>
-              <div className="flex flex-wrap gap-2">
-                {skills.product.map((skill, index) => (
-                  <span key={index} className="px-3 py-1.5 bg-[rgba(55,50,47,0.08)] rounded-full text-[#37322F] text-sm font-medium">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-            
-            <div>
-              <h3 className="text-[#37322F] font-semibold mb-3">AI</h3>
-              <div className="flex flex-wrap gap-2">
-                {skills.ai.map((skill, index) => (
-                  <span key={index} className="px-3 py-1.5 bg-[rgba(55,50,47,0.08)] rounded-full text-[#37322F] text-sm font-medium">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Leadership & Community Section */}
-        <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <h2 className="text-[#37322F] text-2xl md:text-3xl font-semibold font-serif mb-6 pb-4 border-b border-[rgba(55,50,47,0.12)]">
-            Leadership & Community
-          </h2>
-          
-          <ul className="space-y-3">
-            <li className="flex items-start gap-2 text-[#605A57] leading-relaxed">
-              <span className="text-[#37322F] flex-shrink-0">•</span>
-              <span><a href="https://globeeawards.com/kanad-bahalkar/" target="_blank" rel="noopener noreferrer" className="text-[#37322F] underline hover:opacity-70 transition-opacity">Outstanding Leadership Recognition</a> from Globee Business Awards.</span>
-            </li>
-            <li className="flex items-start gap-2 text-[#605A57] leading-relaxed">
-              <span className="text-[#37322F] flex-shrink-0">•</span>
-              <span>Featured on <a href="https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026" target="_blank" rel="noopener noreferrer" className="text-[#37322F] underline hover:opacity-70 transition-opacity">International Business Times</a>, <a href="https://medium.com/authority-magazine/kanad-bahalkar-of-potion-on-mastering-the-art-of-remote-selling-in-a-post-pandemic-world-f642334ad24f" target="_blank" rel="noopener noreferrer" className="text-[#37322F] underline hover:opacity-70 transition-opacity">Authority Magazine</a>, and other industry publications.</span>
-            </li>
-            <li className="flex items-start gap-2 text-[#605A57] leading-relaxed">
-              <span className="text-[#37322F] flex-shrink-0">•</span>
-              <span><a href="https://vimeo.com/431581856/9d7a85c43d?fl=pl&fe=cm" target="_blank" rel="noopener noreferrer" className="text-[#37322F] underline hover:opacity-70 transition-opacity">Advisor and mentor</a> to early-stage founders.</span>
-            </li>
-            <li className="flex items-start gap-2 text-[#605A57] leading-relaxed">
-              <span className="text-[#37322F] flex-shrink-0">•</span>
-              <span>Vice President at Toastmasters in San Diego.</span>
-            </li>
+        <section className="white">
+          <h2 className="gap">Leadership and community</h2>
+          <ul className="bullets linked">
+            <li><a href="https://globeeawards.com/kanad-bahalkar/" target="_blank" rel="noopener noreferrer">Outstanding Leadership Recognition</a> from Globee Business Awards.</li>
+            <li>Featured on <a href="https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026" target="_blank" rel="noopener noreferrer">International Business Times</a>, <a href="https://medium.com/authority-magazine/kanad-bahalkar-of-potion-on-mastering-the-art-of-remote-selling-in-a-post-pandemic-world-f642334ad24f" target="_blank" rel="noopener noreferrer">Authority Magazine</a>, and other industry publications.</li>
+            <li><a href="https://vimeo.com/431581856/9d7a85c43d?fl=pl&fe=cm" target="_blank" rel="noopener noreferrer">Advisor and mentor</a> to early-stage founders.</li>
+            <li>Vice President at Toastmasters in San Diego.</li>
           </ul>
-        </div>
-
-        {/* Download Resume Button */}
-        {/* <div className="bg-white rounded-lg shadow-sm border border-[rgba(55,50,47,0.12)] p-6 md:p-8 mb-6">
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div>
-              <h3 className="text-[#37322F] text-lg font-semibold mb-1">Download Resume</h3>
-              <p className="text-[#605A57] text-sm">Get a PDF copy of this resume</p>
-            </div>
-            <a
-              href="/Kanad%20Bahalkar%20Resume%202026.pdf"
-              download="Kanad Bahalkar Resume 2026.pdf"
-              className="px-6 py-3 bg-[#37322F] text-white rounded-full font-semibold text-sm hover:bg-[#2A2520] transition-all duration-300 shadow-lg hover:shadow-xl flex items-center gap-2"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M7 10L12 15L17 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M12 15V3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-              Download PDF
-            </a>
-          </div>
-        </div> */}
-      </div>
-
-      {/* Footer */}
-      {/* <div className="w-full max-w-[1060px] mx-auto px-6 sm:px-8 md:px-12 lg:px-0">
-        <FooterSection />
-      </div> */}
+        </section>
+      </main>
     </div>
   )
 }

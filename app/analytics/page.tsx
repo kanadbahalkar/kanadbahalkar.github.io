@@ -62,7 +62,7 @@ export default function AnalyticsPage() {
   return (
     <div className="w-full min-h-screen relative bg-[#F7F5F3] overflow-x-hidden flex flex-col">
       {/* Sticky Navigation */}
-      <Navigation />
+      <div className="site"><Navigation /></div>
       
       {/* Page Header */}
       <div className="w-full border-b border-[rgba(55,50,47,0.12)] bg-white/50 backdrop-blur-sm">

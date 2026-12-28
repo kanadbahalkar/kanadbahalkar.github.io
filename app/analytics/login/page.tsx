@@ -32,7 +32,7 @@ export default function AnalyticsLoginPage() {
   return (
     <div className="w-full min-h-screen relative bg-[#F7F5F3] flex flex-col">
       {/* Sticky Navigation */}
-      <Navigation />
+      <div className="site"><Navigation /></div>
       
       {/* Content Wrapper */}
       <div className="flex-1 flex items-center justify-center px-4">

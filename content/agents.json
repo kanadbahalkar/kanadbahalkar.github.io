@@ -2,7 +2,7 @@
   "hero": {
     "badge": "Agents",
     "headline": "The agents I build and run",
-    "description": "Nine systems that handle grants, growth, content and errands. Each one hands its work to a person before anything goes public."
+    "description": "Ten agents that handle grants, growth, content and weekend plans, plus five designs for product teams. Each one hands its work to a person before anything goes public."
   },
   "diagram": {
     "headline": "How they fit together",
@@ -86,6 +86,25 @@
       "gate": ["I review", "the report"]
     },
     {
+      "name": "YouTube research agent",
+      "status": "On demand",
+      "description": "Checks whether people already watch videos on a topic before any work goes into one. If they do, it researches the topic with a source for every claim and builds a timed outline.",
+      "builtWith": "Claude Code, vidIQ",
+      "trigger": ["When", "I ask"],
+      "steps": [["Check for", "demand"], ["Research", "with sources"], ["Build the", "outline"]],
+      "gate": ["I choose the topic", "and the script"]
+    },
+    {
+      "name": "Admin tasks manager",
+      "status": "On demand",
+      "description": "Turns my goals, habits and to-dos into one planner that opens on today. I add tasks in plain words. It files them, merges duplicates and tidies the list.",
+      "builtWith": "Claude Code, Google Sheets, JavaScript",
+      "trigger": ["When", "I ask"],
+      "steps": [["File and", "tidy tasks"], ["Lay out", "the day"]],
+      "gate": ["I do, move", "or drop them"],
+      "next": ["Unfinished tasks", "roll over"]
+    },
+    {
       "name": "Events scout",
       "status": "Live",
       "description": "Reads Eventbrite, Meetup, Luma and AllEvents for the week ahead in San Diego, then emails me ten professional events and ten fun ones, all free or under $20.",
@@ -95,13 +114,54 @@
       "gate": ["I choose", "where to go"]
     },
     {
-      "name": "Rental scout",
-      "status": "Paused",
-      "description": "Checks Craigslist and Zillow alert emails for beach rentals, measures the distance to the sand, and emails me only the new listings that fit.",
-      "builtWith": "Claude, Python, Gmail",
-      "trigger": ["On a", "schedule"],
-      "steps": [["Read listings", "and alerts"], ["Check price", "and distance"], ["Email new", "matches"]],
-      "gate": ["I decide what", "to visit"]
+      "name": "Customer feedback agent",
+      "status": "Planned",
+      "description": "Reads customer calls, support tickets and reviews, groups them by the problem behind them, and ranks those problems so a product team knows what to fix first.",
+      "builtWith": "call recordings, support desk, review sites",
+      "trigger": ["Every", "Monday"],
+      "steps": [["Collect calls,", "tickets, reviews"], ["Group and", "rank problems"]],
+      "gate": ["PM checks", "the ranking"],
+      "next": ["Send the", "weekly brief"]
+    },
+    {
+      "name": "Competitor watch agent",
+      "status": "Planned",
+      "description": "Checks competitors' pricing, product pages and public signals for changes, then explains which ones matter to your product and which ones to ignore.",
+      "builtWith": "public websites, reviews, news",
+      "trigger": ["Weekday", "mornings"],
+      "steps": [["Check pages", "for changes"], ["Explain what", "matters"]],
+      "gate": ["PM decides:", "act or ignore"],
+      "next": ["Update the", "sales notes"]
+    },
+    {
+      "name": "Metrics monitor agent",
+      "status": "Planned",
+      "description": "Watches product metrics every day. When one moves more than usual, it looks for the reason and sends the most likely causes with the evidence.",
+      "builtWith": "product analytics, release history, Slack",
+      "trigger": ["Every", "morning"],
+      "steps": [["Spot unusual", "changes"], ["Look for", "the cause"]],
+      "gate": ["PM confirms", "the cause"],
+      "next": ["Save it to", "the cause log"],
+      "loop": "checks known causes first"
+    },
+    {
+      "name": "Launch agent",
+      "status": "Planned",
+      "description": "Turns a finished release into release notes, help docs and a sales brief, all written from the same approved facts.",
+      "builtWith": "work tracker, code changes, help center",
+      "trigger": ["When a release", "is ready"],
+      "steps": [["Read what", "shipped"], ["Draft notes, docs", "and sales brief"]],
+      "gate": ["Owners edit", "and publish"]
+    },
+    {
+      "name": "Roadmapping agent",
+      "status": "Planned",
+      "description": "Compares the roadmap with real progress every week, flags work that's slipping early, and drafts the board update.",
+      "builtWith": "roadmap, work tracker, past board updates",
+      "trigger": ["Every", "Friday"],
+      "steps": [["Compare plan", "and progress"], ["Flag what's", "slipping"]],
+      "gate": ["Leads confirm", "each flag"],
+      "next": ["Draft the", "board update"]
     }
   ]
 }

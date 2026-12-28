@@ -1,0 +1,170 @@
+{
+  "agents": [
+    {
+      "name": "Grant writer",
+      "summary": "Runs a nonprofit's monthly grant cycle, from finding what's due to drafting approved applications."
+    },
+    {
+      "name": "Events scout",
+      "summary": "Reads four event sites for the week ahead in San Diego and emails me twenty picks."
+    },
+    {
+      "name": "aarrrMetrics",
+      "summary": "Turns a SaaS product's features into tools and skills an AI agent can use."
+    },
+    {
+      "name": "Cadence",
+      "summary": "A LinkedIn ghostwriting team: an orchestrator and seven specialists, working from samples of my own writing."
+    },
+    {
+      "name": "Content researcher",
+      "summary": "Finds the week's viral posts on four channels, fact-checks each claim, and drafts the best three ideas."
+    }
+  ],
+  "quotes": [
+    {
+      "quote": "Kanad's role at Knit Health was both essential and critical as he was leading our technology efforts to execute the product. The innovation proposed and executed by him led to Knit Health's acquisition by Google.",
+      "name": "David Janssens",
+      "role": "CEO, Knit Health (acquired by Google)",
+      "image": "/testimonial-david-janssens.jpeg"
+    },
+    {
+      "quote": "He is a truly exceptional individual whom the tech entrepreneurship community is lucky to have – and I am excited about the impact he will have on our industry.",
+      "name": "David Booth",
+      "role": "CEO, OnDeck",
+      "image": "/testimonial-david-booth.jpeg"
+    },
+    {
+      "quote": "Kanad is an empathetic and effective leader who knows how to motivate his team and deliver results.",
+      "name": "Balaji Thiyagarajan",
+      "role": "Demand Gen, Mavlers",
+      "image": "/testimonial-balaji-thiyagarajan.jpeg"
+    },
+    {
+      "quote": "Kanad is one of the most helpful and innovative people I have worked with during my career.",
+      "name": "Amanda Markell",
+      "role": "Marketing Director, Endurance",
+      "image": "/testimonial-amanda-markell.jpeg"
+    }
+  ],
+  "services": [
+    {
+      "name": "Advisory",
+      "summary": "Strategic guidance for critical product decisions and AI implementation.",
+      "facts": [
+        {
+          "label": "Format",
+          "text": "Month-to-month retainer"
+        },
+        {
+          "label": "For",
+          "text": "Early-stage founders who need expert guidance"
+        },
+        {
+          "label": "Covers",
+          "text": "Monthly strategy sessions, roadmap review, AI implementation guidance, async support"
+        }
+      ]
+    },
+    {
+      "name": "Fractional CPO",
+      "summary": "Part-time Chief Product Officer embedded in your team for hands-on leadership.",
+      "facts": [
+        {
+          "label": "Format",
+          "text": "2–3 days a week"
+        },
+        {
+          "label": "For",
+          "text": "Seed to Series A startups scaling product"
+        },
+        {
+          "label": "Covers",
+          "text": "Everything in Advisory, plus team management, roadmap execution, OKRs, weekly meetings"
+        }
+      ]
+    },
+    {
+      "name": "CPO Training",
+      "summary": "Team enablement and skill development for AI product leadership.",
+      "facts": [
+        {
+          "label": "Format",
+          "text": "Half a day to several weeks"
+        },
+        {
+          "label": "For",
+          "text": "Teams who want to level up their product skills"
+        },
+        {
+          "label": "Covers",
+          "text": "AI product strategy workshops, product discovery, user research, custom curriculum"
+        }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "link": "https://www.youtube.com/watch?v=Q4GwG61ukKk",
+      "image": "/media-video-internet-2.0-conference.jpg",
+      "title": "Artificial Intelligence: Investment Trends and Industry Uses",
+      "source": "Panel, Internet 2.0 Conference, May 2023"
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=a5Nw77looSo",
+      "image": "/media-video-jim-yu.jpg",
+      "title": "From 0 to $100 Million Revenue: How Jim Yu Built an Enterprise SEO Empire",
+      "source": "Podcast, Apr 2024"
+    },
+    {
+      "link": "https://www.youtube.com/watch?v=noZoVWgJKgM",
+      "image": "/media-video-nacho-tuesday.jpg",
+      "title": "NachoTuesday: Designing Great Software User Experiences",
+      "source": "Webinar, Dec 2023"
+    }
+  ],
+  "press": [
+    {
+      "link": "https://finance.yahoo.com/news/potion-launches-aims-generative-ai-213000792.html",
+      "name": "Yahoo Finance"
+    },
+    {
+      "link": "https://www.ibtimes.com/potions-founder-kanad-bahalkar-using-artificial-intelligence-change-way-sales-are-made-3616026",
+      "name": "International Business Times"
+    },
+    {
+      "link": "https://dailycaller.com/2022/10/11/for-co-founder-of-potion-kanad-bahalkar-ai-is-the-solution-for-scalability-problems-in-the-sales-tech-industry/",
+      "name": "Daily Caller"
+    },
+    {
+      "link": "https://www.bizcommunity.com/Article/196/20/233781.html",
+      "name": "Biz Community"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a Fractional Chief Product Officer?",
+      "answer": "A Fractional CPO provides part-time, executive-level product leadership to your company. You get the strategic expertise and hands-on guidance of a seasoned CPO without the full-time commitment. I work embedded in your team, typically 2-3 days per week, leading product strategy, team management, and roadmap execution."
+    },
+    {
+      "question": "How do you approach AI product strategy?",
+      "answer": "I focus on finding real problems that AI can solve, not just applying AI for its own sake. My approach starts with understanding your users deeply, identifying high-impact use cases, and building MVPs to validate assumptions quickly. I help teams navigate technical complexity while keeping the focus on business outcomes and user value."
+    },
+    {
+      "question": "What industries and company stages do you work with?",
+      "answer": "I primarily work with pre-seed stage to Series A startups in tech, AI, and SaaS. My sweet spot is helping founders transition from 0-to-1 product discovery to scalable product operations. I've worked with companies building AI tools, B2B platforms, and consumer applications. If you're at a pivot point or scaling challenge, I can help."
+    },
+    {
+      "question": "What's your typical engagement model?",
+      "answer": "Engagements typically start with a 3-month initial commitment to allow for meaningful impact. For advisory work, I offer monthly retainers with regular strategy sessions. For fractional CPO roles, I'm embedded in your team 2-3 days per week. Workshops and training are custom-designed based on your team's specific needs and can range from half-day sessions to multi-week programs."
+    },
+    {
+      "question": "How quickly can you start making an impact?",
+      "answer": "In the first 2 weeks, I conduct deep discovery to understand your product, team, and challenges. By week 3-4, you'll see concrete outputs like refined product strategy, improved team processes, or validated roadmap priorities. Most clients see measurable improvements in team velocity and product clarity within the first month."
+    },
+    {
+      "question": "How do we get started?",
+      "answer": "Message me on LinkedIn about your specific challenges and goals. We'll explore whether there's a good fit and what engagement model makes the most sense for your situation. If we're aligned, I can typically start within 1-2 weeks depending on current commitments."
+    }
+  ]
+}
